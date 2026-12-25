@@ -1,5 +1,7 @@
 # 座標だけから初期被覆を作る
 
+**日本語** · [English](README.en.md)
+
 前版の PyTorch チャートオートエンコーダ（CAE）に、点群からチャートの重なりを推定する処理を加えた独立実行版です。入力にメッシュ、チャート所属、内在次元、正解のベッチ数は不要です。
 
 [実験結果と限界](REPORT.md)　／　[70試行の記録](results/benchmark.csv)　／　[推定器](cover.py)　／　[実行プログラム](cloud.py)
@@ -16,7 +18,7 @@ python cloud.py --input torus6000.csv --out my_cover
 python plot_cover.py my_cover --out my_cover/coverage.png
 ~~~
 
-出力先は新しいディレクトリまたは空のディレクトリにしてください。入力は変更しません。
+出力先は新しいディレクトリまたは空のディレクトリにしてください。入力は変更しません。図のラベルを英語にするには、plot_cover.py に `--lang en` を追加してください。
 
 ## 自分の点群を使う
 

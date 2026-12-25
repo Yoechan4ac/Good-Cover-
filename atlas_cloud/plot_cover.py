@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 from matplotlib import font_manager
 
 
-def draw(folder, dest):
+def draw(folder, dest, lang="auto"):
     folder = Path(folder)
     packed = np.load(folder/"cover.npz", allow_pickle=False)
     q = packed["points"]
@@ -31,7 +31,7 @@ def draw(folder, dest):
         u /= np.linalg.norm(u)
         v = np.linalg.svd(q-np.outer(q@u,u),full_matrices=False)[2][0]
         xy = np.column_stack([q@v,q@u])
-    japanese = any(f.name=='Meiryo' for f in font_manager.fontManager.ttflist)
+    japanese = lang == "auto" and any(f.name=='Meiryo' for f in font_manager.fontManager.ttflist)
     if japanese:
         plt.rcParams['font.family'] = 'Meiryo'
     navy, grey = '#16324c','#4c6278'
@@ -39,8 +39,9 @@ def draw(folder, dest):
     fig = plt.figure(figsize=(11.5,5.75),dpi=140,facecolor='#fcfdfd')
     fig.text(.048,.91,'点群から推定した初期被覆' if japanese else 'Initial cover estimated from coordinates',
              color=navy,fontsize=18,fontweight='bold')
+    point_label = "training points" if (folder / "training.json").is_file() else "points"
     cap = (f'学習点 {len(q):,}   /   チャート {mask.shape[1]} 枚   /   近傍数 {report["neighbors"]}   /   半径倍率 {report["scale"]:.2f}'
-           if japanese else f'{len(q):,} points   /   {mask.shape[1]} charts   /   k = {report["neighbors"]}   /   scale = {report["scale"]:.2f}')
+           if japanese else f'{len(q):,} {point_label}   /   {mask.shape[1]} charts   /   k = {report["neighbors"]}   /   radius scale = {report["scale"]:.2f}')
     fig.text(.049,.842,cap,color=grey,fontsize=11)
     ax = fig.add_axes([.03,.21,.51,.55])
     tags = mask[:,j].astype(int)+2*mask[:,k].astype(int)
@@ -50,7 +51,7 @@ def draw(folder, dest):
     ax.set_aspect('equal',adjustable='datalim')
     ax.autoscale(enable=True,tight=True)
     ax.axis('off')
-    fig.text(.048,.774,'重なりが最も大きい2領域の投影' if japanese else 'Most overlapping pair, projected',color=navy,fontsize=12)
+    fig.text(.048,.774,'重なりが最も大きい2領域の投影' if japanese else 'Projection of the two charts with the largest overlap',color=navy,fontsize=12)
     labels = [f'A ({j})',f'B ({k})','共通部分' if japanese else 'Shared']
     for x,i,lab in zip((.055,.195,.335),(1,2,3),labels):
         fig.text(x,.127,'●',color=colors[i],fontsize=12)
@@ -80,6 +81,8 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("folder",type=Path)
     p.add_argument("--out",type=Path,default=Path("coverage.png"))
+    p.add_argument("--lang", choices=("auto", "en"), default="auto",
+                   help="Use English labels (en) or Japanese when Meiryo is available (auto).")
     args=p.parse_args()
-    draw(args.folder,args.out)
+    draw(args.folder,args.out,args.lang)
 
