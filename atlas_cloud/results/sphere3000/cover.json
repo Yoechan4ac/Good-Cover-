@@ -1,0 +1,6560 @@
+{
+  "input_rows": 2100,
+  "unique_rows": 2100,
+  "ambient": 3,
+  "latent": 2,
+  "neighbors": 14,
+  "overlap_cap": 7,
+  "topology_certified": false,
+  "components": 1,
+  "charts": 37,
+  "scale": 1.5,
+  "betti": [
+    1,
+    0,
+    1
+  ],
+  "coverage": 1.0,
+  "min_size": 122,
+  "max_order": 5,
+  "plateau": 9,
+  "disconnected": 16,
+  "overlaps": [
+    {
+      "charts": [
+        0
+      ],
+      "support": 209,
+      "components": 1
+    },
+    {
+      "charts": [
+        1
+      ],
+      "support": 148,
+      "components": 1
+    },
+    {
+      "charts": [
+        2
+      ],
+      "support": 189,
+      "components": 1
+    },
+    {
+      "charts": [
+        3
+      ],
+      "support": 171,
+      "components": 1
+    },
+    {
+      "charts": [
+        4
+      ],
+      "support": 235,
+      "components": 1
+    },
+    {
+      "charts": [
+        5
+      ],
+      "support": 185,
+      "components": 1
+    },
+    {
+      "charts": [
+        6
+      ],
+      "support": 157,
+      "components": 1
+    },
+    {
+      "charts": [
+        7
+      ],
+      "support": 129,
+      "components": 1
+    },
+    {
+      "charts": [
+        8
+      ],
+      "support": 175,
+      "components": 1
+    },
+    {
+      "charts": [
+        9
+      ],
+      "support": 186,
+      "components": 1
+    },
+    {
+      "charts": [
+        10
+      ],
+      "support": 226,
+      "components": 1
+    },
+    {
+      "charts": [
+        11
+      ],
+      "support": 171,
+      "components": 1
+    },
+    {
+      "charts": [
+        12
+      ],
+      "support": 203,
+      "components": 1
+    },
+    {
+      "charts": [
+        13
+      ],
+      "support": 168,
+      "components": 1
+    },
+    {
+      "charts": [
+        14
+      ],
+      "support": 211,
+      "components": 1
+    },
+    {
+      "charts": [
+        15
+      ],
+      "support": 210,
+      "components": 1
+    },
+    {
+      "charts": [
+        16
+      ],
+      "support": 151,
+      "components": 1
+    },
+    {
+      "charts": [
+        17
+      ],
+      "support": 193,
+      "components": 1
+    },
+    {
+      "charts": [
+        18
+      ],
+      "support": 168,
+      "components": 1
+    },
+    {
+      "charts": [
+        19
+      ],
+      "support": 237,
+      "components": 1
+    },
+    {
+      "charts": [
+        20
+      ],
+      "support": 168,
+      "components": 1
+    },
+    {
+      "charts": [
+        21
+      ],
+      "support": 165,
+      "components": 1
+    },
+    {
+      "charts": [
+        22
+      ],
+      "support": 220,
+      "components": 1
+    },
+    {
+      "charts": [
+        23
+      ],
+      "support": 192,
+      "components": 1
+    },
+    {
+      "charts": [
+        24
+      ],
+      "support": 164,
+      "components": 1
+    },
+    {
+      "charts": [
+        25
+      ],
+      "support": 224,
+      "components": 1
+    },
+    {
+      "charts": [
+        26
+      ],
+      "support": 242,
+      "components": 1
+    },
+    {
+      "charts": [
+        27
+      ],
+      "support": 184,
+      "components": 1
+    },
+    {
+      "charts": [
+        28
+      ],
+      "support": 173,
+      "components": 1
+    },
+    {
+      "charts": [
+        29
+      ],
+      "support": 122,
+      "components": 1
+    },
+    {
+      "charts": [
+        30
+      ],
+      "support": 210,
+      "components": 1
+    },
+    {
+      "charts": [
+        31
+      ],
+      "support": 164,
+      "components": 1
+    },
+    {
+      "charts": [
+        32
+      ],
+      "support": 176,
+      "components": 1
+    },
+    {
+      "charts": [
+        33
+      ],
+      "support": 219,
+      "components": 1
+    },
+    {
+      "charts": [
+        34
+      ],
+      "support": 152,
+      "components": 1
+    },
+    {
+      "charts": [
+        35
+      ],
+      "support": 136,
+      "components": 1
+    },
+    {
+      "charts": [
+        36
+      ],
+      "support": 132,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        6
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        9
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        12
+      ],
+      "support": 57,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        13
+      ],
+      "support": 36,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        14
+      ],
+      "support": 63,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        17
+      ],
+      "support": 70,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        25
+      ],
+      "support": 94,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        26
+      ],
+      "support": 46,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        27
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        28
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        36
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        8
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        10
+      ],
+      "support": 37,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        11
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        15
+      ],
+      "support": 35,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        16
+      ],
+      "support": 48,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        22
+      ],
+      "support": 31,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        29
+      ],
+      "support": 53,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        31
+      ],
+      "support": 72,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        33
+      ],
+      "support": 83,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        6
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        7
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        8
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        9
+      ],
+      "support": 23,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        14
+      ],
+      "support": 45,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        15
+      ],
+      "support": 57,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        21
+      ],
+      "support": 74,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        23
+      ],
+      "support": 65,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        34
+      ],
+      "support": 81,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        35
+      ],
+      "support": 71,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        36
+      ],
+      "support": 48,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        8
+      ],
+      "support": 16,
+      "components": 2
+    },
+    {
+      "charts": [
+        3,
+        9
+      ],
+      "support": 20,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        11
+      ],
+      "support": 35,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        12
+      ],
+      "support": 24,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        17
+      ],
+      "support": 15,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        20
+      ],
+      "support": 60,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        22
+      ],
+      "support": 71,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        23
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        24
+      ],
+      "support": 69,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        27
+      ],
+      "support": 74,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        32
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        7
+      ],
+      "support": 2,
+      "components": 2
+    },
+    {
+      "charts": [
+        4,
+        10
+      ],
+      "support": 48,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        13
+      ],
+      "support": 50,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        16
+      ],
+      "support": 27,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        18
+      ],
+      "support": 82,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        19
+      ],
+      "support": 104,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        25
+      ],
+      "support": 32,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        26
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        28
+      ],
+      "support": 96,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        30
+      ],
+      "support": 120,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        10
+      ],
+      "support": 33,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        11
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        12
+      ],
+      "support": 29,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        13
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        19
+      ],
+      "support": 88,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        20
+      ],
+      "support": 65,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        26
+      ],
+      "support": 103,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        32
+      ],
+      "support": 87,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        13
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        14
+      ],
+      "support": 35,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18
+      ],
+      "support": 55,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        21
+      ],
+      "support": 54,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        25
+      ],
+      "support": 84,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        28
+      ],
+      "support": 66,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        30
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        36
+      ],
+      "support": 58,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        15
+      ],
+      "support": 48,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        16
+      ],
+      "support": 27,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        18
+      ],
+      "support": 36,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        21
+      ],
+      "support": 39,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        29
+      ],
+      "support": 48,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        30
+      ],
+      "support": 51,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        35
+      ],
+      "support": 54,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        9
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        11
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        15
+      ],
+      "support": 44,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        22
+      ],
+      "support": 91,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        23
+      ],
+      "support": 80,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        24
+      ],
+      "support": 71,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        33
+      ],
+      "support": 110,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        14
+      ],
+      "support": 54,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        17
+      ],
+      "support": 74,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        23
+      ],
+      "support": 86,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        24
+      ],
+      "support": 68,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        27
+      ],
+      "support": 47,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        34
+      ],
+      "support": 78,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        11
+      ],
+      "support": 34,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        16
+      ],
+      "support": 81,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        19
+      ],
+      "support": 58,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        30
+      ],
+      "support": 55,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        31
+      ],
+      "support": 104,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        32
+      ],
+      "support": 89,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        20
+      ],
+      "support": 36,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        22
+      ],
+      "support": 94,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        31
+      ],
+      "support": 73,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        32
+      ],
+      "support": 69,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        33
+      ],
+      "support": 37,
+      "components": 1
+    },
+    {
+      "charts": [
+        12,
+        13
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        12,
+        17
+      ],
+      "support": 62,
+      "components": 1
+    },
+    {
+      "charts": [
+        12,
+        20
+      ],
+      "support": 67,
+      "components": 1
+    },
+    {
+      "charts": [
+        12,
+        26
+      ],
+      "support": 83,
+      "components": 1
+    },
+    {
+      "charts": [
+        12,
+        27
+      ],
+      "support": 90,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        19
+      ],
+      "support": 86,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        25
+      ],
+      "support": 76,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        26
+      ],
+      "support": 86,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        28
+      ],
+      "support": 51,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        17
+      ],
+      "support": 66,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        21
+      ],
+      "support": 23,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        23
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        25
+      ],
+      "support": 39,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        34
+      ],
+      "support": 76,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        36
+      ],
+      "support": 83,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        16
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        21
+      ],
+      "support": 24,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        22
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        23
+      ],
+      "support": 38,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        29
+      ],
+      "support": 83,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        33
+      ],
+      "support": 83,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        34
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        35
+      ],
+      "support": 88,
+      "components": 1
+    },
+    {
+      "charts": [
+        16,
+        18
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        16,
+        29
+      ],
+      "support": 33,
+      "components": 1
+    },
+    {
+      "charts": [
+        16,
+        30
+      ],
+      "support": 84,
+      "components": 1
+    },
+    {
+      "charts": [
+        16,
+        31
+      ],
+      "support": 43,
+      "components": 1
+    },
+    {
+      "charts": [
+        16,
+        33
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        17,
+        23
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        17,
+        24
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        17,
+        25
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        17,
+        27
+      ],
+      "support": 104,
+      "components": 1
+    },
+    {
+      "charts": [
+        17,
+        34
+      ],
+      "support": 20,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        21
+      ],
+      "support": 36,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        25
+      ],
+      "support": 29,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        28
+      ],
+      "support": 84,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        30
+      ],
+      "support": 96,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        35
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        19,
+        25
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        19,
+        26
+      ],
+      "support": 104,
+      "components": 1
+    },
+    {
+      "charts": [
+        19,
+        28
+      ],
+      "support": 29,
+      "components": 1
+    },
+    {
+      "charts": [
+        19,
+        30
+      ],
+      "support": 19,
+      "components": 1
+    },
+    {
+      "charts": [
+        19,
+        32
+      ],
+      "support": 39,
+      "components": 1
+    },
+    {
+      "charts": [
+        20,
+        22
+      ],
+      "support": 15,
+      "components": 1
+    },
+    {
+      "charts": [
+        20,
+        26
+      ],
+      "support": 34,
+      "components": 1
+    },
+    {
+      "charts": [
+        20,
+        27
+      ],
+      "support": 35,
+      "components": 1
+    },
+    {
+      "charts": [
+        20,
+        32
+      ],
+      "support": 49,
+      "components": 1
+    },
+    {
+      "charts": [
+        21,
+        25
+      ],
+      "support": 3,
+      "components": 2
+    },
+    {
+      "charts": [
+        21,
+        28
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        21,
+        30
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        21,
+        34
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        21,
+        35
+      ],
+      "support": 67,
+      "components": 1
+    },
+    {
+      "charts": [
+        21,
+        36
+      ],
+      "support": 64,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        23
+      ],
+      "support": 16,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        24
+      ],
+      "support": 71,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        27
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        31
+      ],
+      "support": 34,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        32
+      ],
+      "support": 10,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        33
+      ],
+      "support": 109,
+      "components": 1
+    },
+    {
+      "charts": [
+        23,
+        24
+      ],
+      "support": 66,
+      "components": 1
+    },
+    {
+      "charts": [
+        23,
+        33
+      ],
+      "support": 34,
+      "components": 1
+    },
+    {
+      "charts": [
+        23,
+        34
+      ],
+      "support": 73,
+      "components": 1
+    },
+    {
+      "charts": [
+        23,
+        35
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        24,
+        27
+      ],
+      "support": 36,
+      "components": 1
+    },
+    {
+      "charts": [
+        24,
+        33
+      ],
+      "support": 23,
+      "components": 1
+    },
+    {
+      "charts": [
+        24,
+        34
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        25,
+        26
+      ],
+      "support": 24,
+      "components": 2
+    },
+    {
+      "charts": [
+        25,
+        28
+      ],
+      "support": 96,
+      "components": 1
+    },
+    {
+      "charts": [
+        25,
+        36
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        26,
+        27
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        26,
+        32
+      ],
+      "support": 19,
+      "components": 1
+    },
+    {
+      "charts": [
+        28,
+        30
+      ],
+      "support": 42,
+      "components": 1
+    },
+    {
+      "charts": [
+        29,
+        30
+      ],
+      "support": 11,
+      "components": 2
+    },
+    {
+      "charts": [
+        29,
+        31
+      ],
+      "support": 3,
+      "components": 2
+    },
+    {
+      "charts": [
+        29,
+        33
+      ],
+      "support": 41,
+      "components": 1
+    },
+    {
+      "charts": [
+        29,
+        35
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        31,
+        32
+      ],
+      "support": 57,
+      "components": 1
+    },
+    {
+      "charts": [
+        31,
+        33
+      ],
+      "support": 37,
+      "components": 1
+    },
+    {
+      "charts": [
+        33,
+        35
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        34,
+        35
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        34,
+        36
+      ],
+      "support": 30,
+      "components": 1
+    },
+    {
+      "charts": [
+        35,
+        36
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        6,
+        14
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        6,
+        25
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        6,
+        28
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        6,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        9,
+        14
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        9,
+        17
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        12,
+        13
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        12,
+        17
+      ],
+      "support": 27,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        12,
+        26
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        12,
+        27
+      ],
+      "support": 19,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        13,
+        25
+      ],
+      "support": 25,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        13,
+        26
+      ],
+      "support": 17,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        13,
+        28
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        14,
+        17
+      ],
+      "support": 30,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        14,
+        25
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        14,
+        36
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        17,
+        25
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        17,
+        27
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        25,
+        26
+      ],
+      "support": 11,
+      "components": 2
+    },
+    {
+      "charts": [
+        0,
+        25,
+        28
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        25,
+        36
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        8,
+        15
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        8,
+        22
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        8,
+        33
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        10,
+        11
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        10,
+        16
+      ],
+      "support": 26,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        10,
+        31
+      ],
+      "support": 37,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        11,
+        22
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        11,
+        31
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        11,
+        33
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        15,
+        16
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        15,
+        29
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        15,
+        33
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        16,
+        29
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        16,
+        31
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        16,
+        33
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        22,
+        31
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        22,
+        33
+      ],
+      "support": 31,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        29,
+        31
+      ],
+      "support": 3,
+      "components": 2
+    },
+    {
+      "charts": [
+        1,
+        29,
+        33
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        31,
+        33
+      ],
+      "support": 31,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        6,
+        14
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        6,
+        21
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        6,
+        36
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        7,
+        15
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        7,
+        21
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        7,
+        35
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        8,
+        15
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        8,
+        23
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        9,
+        14
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        9,
+        23
+      ],
+      "support": 19,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        9,
+        34
+      ],
+      "support": 23,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        14,
+        21
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        14,
+        23
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        14,
+        34
+      ],
+      "support": 34,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        14,
+        36
+      ],
+      "support": 26,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        15,
+        21
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        15,
+        23
+      ],
+      "support": 20,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        15,
+        34
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        15,
+        35
+      ],
+      "support": 43,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        21,
+        34
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        21,
+        35
+      ],
+      "support": 41,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        21,
+        36
+      ],
+      "support": 36,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        23,
+        34
+      ],
+      "support": 43,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        23,
+        35
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        34,
+        35
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        34,
+        36
+      ],
+      "support": 17,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        35,
+        36
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        8,
+        22
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        8,
+        23
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        8,
+        24
+      ],
+      "support": 16,
+      "components": 2
+    },
+    {
+      "charts": [
+        3,
+        9,
+        17
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        9,
+        24
+      ],
+      "support": 16,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        9,
+        27
+      ],
+      "support": 16,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        11,
+        20
+      ],
+      "support": 18,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        11,
+        22
+      ],
+      "support": 26,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        11,
+        32
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        12,
+        17
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        12,
+        20
+      ],
+      "support": 17,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        12,
+        27
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        17,
+        24
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        17,
+        27
+      ],
+      "support": 15,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        20,
+        22
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        20,
+        27
+      ],
+      "support": 24,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        20,
+        32
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        22,
+        24
+      ],
+      "support": 41,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        22,
+        27
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        22,
+        32
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        23,
+        24
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        24,
+        27
+      ],
+      "support": 26,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        18
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        25
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        28
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        30
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        7,
+        16
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        7,
+        18
+      ],
+      "support": 2,
+      "components": 2
+    },
+    {
+      "charts": [
+        4,
+        7,
+        30
+      ],
+      "support": 2,
+      "components": 2
+    },
+    {
+      "charts": [
+        4,
+        10,
+        16
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        10,
+        19
+      ],
+      "support": 27,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        10,
+        30
+      ],
+      "support": 29,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        13,
+        19
+      ],
+      "support": 41,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        13,
+        25
+      ],
+      "support": 18,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        13,
+        26
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        13,
+        28
+      ],
+      "support": 29,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        16,
+        18
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        16,
+        30
+      ],
+      "support": 27,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        18,
+        25
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        18,
+        28
+      ],
+      "support": 57,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        18,
+        30
+      ],
+      "support": 62,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        19,
+        25
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        19,
+        26
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        19,
+        28
+      ],
+      "support": 29,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        19,
+        30
+      ],
+      "support": 19,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        25,
+        28
+      ],
+      "support": 32,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        28,
+        30
+      ],
+      "support": 41,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        10,
+        11
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        10,
+        19
+      ],
+      "support": 23,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        10,
+        32
+      ],
+      "support": 30,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        11,
+        20
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        11,
+        32
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        12,
+        20
+      ],
+      "support": 21,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        12,
+        26
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        13,
+        19
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        13,
+        26
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        19,
+        26
+      ],
+      "support": 60,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        19,
+        32
+      ],
+      "support": 33,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        20,
+        26
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        20,
+        32
+      ],
+      "support": 37,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        26,
+        32
+      ],
+      "support": 19,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        13,
+        25
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        13,
+        28
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        14,
+        21
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        14,
+        25
+      ],
+      "support": 17,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        14,
+        36
+      ],
+      "support": 26,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18,
+        21
+      ],
+      "support": 18,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18,
+        25
+      ],
+      "support": 23,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18,
+        28
+      ],
+      "support": 38,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18,
+        30
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        21,
+        25
+      ],
+      "support": 3,
+      "components": 2
+    },
+    {
+      "charts": [
+        6,
+        21,
+        28
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        21,
+        36
+      ],
+      "support": 35,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        25,
+        28
+      ],
+      "support": 50,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        25,
+        36
+      ],
+      "support": 18,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        28,
+        30
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        15,
+        21
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        15,
+        29
+      ],
+      "support": 35,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        15,
+        35
+      ],
+      "support": 34,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        16,
+        18
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        16,
+        29
+      ],
+      "support": 10,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        16,
+        30
+      ],
+      "support": 25,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        18,
+        21
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        18,
+        30
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        18,
+        35
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        21,
+        30
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        21,
+        35
+      ],
+      "support": 27,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        29,
+        30
+      ],
+      "support": 10,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        29,
+        35
+      ],
+      "support": 21,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        9,
+        23
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        9,
+        24
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        11,
+        22
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        11,
+        33
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        15,
+        22
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        15,
+        23
+      ],
+      "support": 23,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        15,
+        33
+      ],
+      "support": 38,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        22,
+        23
+      ],
+      "support": 16,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        22,
+        24
+      ],
+      "support": 44,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        22,
+        33
+      ],
+      "support": 69,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        23,
+        24
+      ],
+      "support": 38,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        23,
+        33
+      ],
+      "support": 34,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        24,
+        33
+      ],
+      "support": 23,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        14,
+        17
+      ],
+      "support": 34,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        14,
+        23
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        14,
+        34
+      ],
+      "support": 38,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        17,
+        23
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        17,
+        24
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        17,
+        27
+      ],
+      "support": 35,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        17,
+        34
+      ],
+      "support": 20,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        23,
+        24
+      ],
+      "support": 40,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        23,
+        34
+      ],
+      "support": 49,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        24,
+        27
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        24,
+        34
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        11,
+        31
+      ],
+      "support": 32,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        11,
+        32
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        16,
+        30
+      ],
+      "support": 38,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        16,
+        31
+      ],
+      "support": 41,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        19,
+        30
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        19,
+        32
+      ],
+      "support": 26,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        31,
+        32
+      ],
+      "support": 48,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        20,
+        22
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        20,
+        32
+      ],
+      "support": 18,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        22,
+        31
+      ],
+      "support": 33,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        22,
+        32
+      ],
+      "support": 10,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        22,
+        33
+      ],
+      "support": 36,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        31,
+        32
+      ],
+      "support": 35,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        31,
+        33
+      ],
+      "support": 20,
+      "components": 1
+    },
+    {
+      "charts": [
+        12,
+        13,
+        26
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        12,
+        17,
+        27
+      ],
+      "support": 54,
+      "components": 1
+    },
+    {
+      "charts": [
+        12,
+        20,
+        26
+      ],
+      "support": 20,
+      "components": 1
+    },
+    {
+      "charts": [
+        12,
+        20,
+        27
+      ],
+      "support": 26,
+      "components": 1
+    },
+    {
+      "charts": [
+        12,
+        26,
+        27
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        19,
+        25
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        19,
+        26
+      ],
+      "support": 52,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        19,
+        28
+      ],
+      "support": 20,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        25,
+        26
+      ],
+      "support": 19,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        25,
+        28
+      ],
+      "support": 40,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        17,
+        25
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        17,
+        34
+      ],
+      "support": 18,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        21,
+        34
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        21,
+        36
+      ],
+      "support": 23,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        23,
+        34
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        25,
+        36
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        34,
+        36
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        16,
+        29
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        21,
+        35
+      ],
+      "support": 24,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        22,
+        33
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        23,
+        33
+      ],
+      "support": 17,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        23,
+        34
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        23,
+        35
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        29,
+        33
+      ],
+      "support": 34,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        29,
+        35
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        15,
+        33,
+        35
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        16,
+        18,
+        30
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        16,
+        29,
+        30
+      ],
+      "support": 9,
+      "components": 2
+    },
+    {
+      "charts": [
+        16,
+        29,
+        31
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        16,
+        29,
+        33
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        16,
+        31,
+        33
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        17,
+        23,
+        34
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        17,
+        24,
+        27
+      ],
+      "support": 10,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        21,
+        25
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        21,
+        28
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        21,
+        30
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        21,
+        35
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        21,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        25,
+        28
+      ],
+      "support": 28,
+      "components": 1
+    },
+    {
+      "charts": [
+        18,
+        28,
+        30
+      ],
+      "support": 38,
+      "components": 1
+    },
+    {
+      "charts": [
+        19,
+        25,
+        26
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        19,
+        25,
+        28
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        19,
+        26,
+        32
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        19,
+        28,
+        30
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        20,
+        22,
+        32
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        20,
+        26,
+        32
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        21,
+        25,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        21,
+        34,
+        35
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        21,
+        34,
+        36
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        21,
+        35,
+        36
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        23,
+        24
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        23,
+        33
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        24,
+        27
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        24,
+        33
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        31,
+        32
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        31,
+        33
+      ],
+      "support": 20,
+      "components": 1
+    },
+    {
+      "charts": [
+        23,
+        24,
+        33
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        23,
+        24,
+        34
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        29,
+        31,
+        33
+      ],
+      "support": 2,
+      "components": 2
+    },
+    {
+      "charts": [
+        0,
+        6,
+        14,
+        25
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        6,
+        14,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        6,
+        25,
+        28
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        6,
+        25,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        9,
+        14,
+        17
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        12,
+        13,
+        26
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        12,
+        17,
+        27
+      ],
+      "support": 19,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        13,
+        25,
+        26
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        13,
+        25,
+        28
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        14,
+        17,
+        25
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        14,
+        25,
+        36
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        8,
+        15,
+        33
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        8,
+        22,
+        33
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        10,
+        11,
+        31
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        10,
+        16,
+        31
+      ],
+      "support": 26,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        11,
+        22,
+        31
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        11,
+        22,
+        33
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        11,
+        31,
+        33
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        15,
+        16,
+        29
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        15,
+        29,
+        33
+      ],
+      "support": 21,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        16,
+        29,
+        31
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        16,
+        29,
+        33
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        16,
+        31,
+        33
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        22,
+        31,
+        33
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        29,
+        31,
+        33
+      ],
+      "support": 2,
+      "components": 2
+    },
+    {
+      "charts": [
+        2,
+        6,
+        14,
+        21
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        6,
+        14,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        6,
+        21,
+        36
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        7,
+        15,
+        21
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        7,
+        15,
+        35
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        7,
+        21,
+        35
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        8,
+        15,
+        23
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        9,
+        14,
+        23
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        9,
+        14,
+        34
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        9,
+        23,
+        34
+      ],
+      "support": 19,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        14,
+        21,
+        34
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        14,
+        21,
+        36
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        14,
+        23,
+        34
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        14,
+        34,
+        36
+      ],
+      "support": 15,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        15,
+        21,
+        35
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        15,
+        23,
+        34
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        15,
+        23,
+        35
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        21,
+        34,
+        35
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        21,
+        34,
+        36
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        21,
+        35,
+        36
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        8,
+        22,
+        24
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        8,
+        23,
+        24
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        9,
+        17,
+        24
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        9,
+        17,
+        27
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        9,
+        24,
+        27
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        11,
+        20,
+        22
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        11,
+        20,
+        32
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        11,
+        22,
+        32
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        12,
+        17,
+        27
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        12,
+        20,
+        27
+      ],
+      "support": 15,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        17,
+        24,
+        27
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        20,
+        22,
+        32
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        22,
+        24,
+        27
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        18,
+        25
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        18,
+        28
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        18,
+        30
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        25,
+        28
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        28,
+        30
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        7,
+        16,
+        18
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        7,
+        16,
+        30
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        7,
+        18,
+        30
+      ],
+      "support": 2,
+      "components": 2
+    },
+    {
+      "charts": [
+        4,
+        10,
+        16,
+        30
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        10,
+        19,
+        30
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        13,
+        19,
+        25
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        13,
+        19,
+        26
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        13,
+        19,
+        28
+      ],
+      "support": 20,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        13,
+        25,
+        28
+      ],
+      "support": 18,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        16,
+        18,
+        30
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        18,
+        25,
+        28
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        18,
+        28,
+        30
+      ],
+      "support": 37,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        19,
+        25,
+        28
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        19,
+        28,
+        30
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        10,
+        11,
+        32
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        10,
+        19,
+        32
+      ],
+      "support": 20,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        11,
+        20,
+        32
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        12,
+        20,
+        26
+      ],
+      "support": 14,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        13,
+        19,
+        26
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        19,
+        26,
+        32
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        5,
+        20,
+        26,
+        32
+      ],
+      "support": 7,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        13,
+        25,
+        28
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        14,
+        21,
+        36
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        14,
+        25,
+        36
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18,
+        21,
+        25
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18,
+        21,
+        28
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18,
+        21,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18,
+        25,
+        28
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        18,
+        28,
+        30
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        6,
+        21,
+        25,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        15,
+        21,
+        35
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        15,
+        29,
+        35
+      ],
+      "support": 21,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        16,
+        18,
+        30
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        16,
+        29,
+        30
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        18,
+        21,
+        30
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        7,
+        18,
+        21,
+        35
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        9,
+        23,
+        24
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        11,
+        22,
+        33
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        15,
+        22,
+        33
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        15,
+        23,
+        33
+      ],
+      "support": 17,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        22,
+        23,
+        24
+      ],
+      "support": 11,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        22,
+        23,
+        33
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        22,
+        24,
+        33
+      ],
+      "support": 22,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        23,
+        24,
+        33
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        14,
+        17,
+        34
+      ],
+      "support": 18,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        14,
+        23,
+        34
+      ],
+      "support": 12,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        17,
+        23,
+        34
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        17,
+        24,
+        27
+      ],
+      "support": 10,
+      "components": 1
+    },
+    {
+      "charts": [
+        9,
+        23,
+        24,
+        34
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        10,
+        11,
+        31,
+        32
+      ],
+      "support": 26,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        20,
+        22,
+        32
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        22,
+        31,
+        32
+      ],
+      "support": 4,
+      "components": 1
+    },
+    {
+      "charts": [
+        11,
+        22,
+        31,
+        33
+      ],
+      "support": 19,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        19,
+        25,
+        26
+      ],
+      "support": 5,
+      "components": 1
+    },
+    {
+      "charts": [
+        13,
+        19,
+        25,
+        28
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        14,
+        21,
+        34,
+        36
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        16,
+        29,
+        31,
+        33
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        22,
+        23,
+        24,
+        33
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        0,
+        6,
+        14,
+        25,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        11,
+        22,
+        31,
+        33
+      ],
+      "support": 13,
+      "components": 1
+    },
+    {
+      "charts": [
+        1,
+        16,
+        29,
+        31,
+        33
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        6,
+        14,
+        21,
+        36
+      ],
+      "support": 2,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        7,
+        15,
+        21,
+        35
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        9,
+        14,
+        23,
+        34
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        2,
+        14,
+        21,
+        34,
+        36
+      ],
+      "support": 6,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        9,
+        17,
+        24,
+        27
+      ],
+      "support": 3,
+      "components": 1
+    },
+    {
+      "charts": [
+        3,
+        11,
+        20,
+        22,
+        32
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        18,
+        25,
+        28
+      ],
+      "support": 8,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        6,
+        18,
+        28,
+        30
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        7,
+        16,
+        18,
+        30
+      ],
+      "support": 1,
+      "components": 1
+    },
+    {
+      "charts": [
+        4,
+        13,
+        19,
+        25,
+        28
+      ],
+      "support": 9,
+      "components": 1
+    },
+    {
+      "charts": [
+        8,
+        22,
+        23,
+        24,
+        33
+      ],
+      "support": 8,
+      "components": 1
+    }
+  ],
+  "scans": {
+    "46": [
+      {
+        "scale": 1.05,
+        "order": 3,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          33,
+          0
+        ],
+        "maximal": 68,
+        "single_witness": 16,
+        "mean_overlap": 1.53,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.1,
+        "order": 3,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          25,
+          0
+        ],
+        "maximal": 73,
+        "single_witness": 14,
+        "mean_overlap": 1.6714285714285715,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.15,
+        "order": 4,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          18,
+          0
+        ],
+        "maximal": 71,
+        "single_witness": 12,
+        "mean_overlap": 1.8257142857142856,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.2,
+        "order": 4,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          9,
+          1
+        ],
+        "maximal": 77,
+        "single_witness": 12,
+        "mean_overlap": 1.9766666666666666,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.25,
+        "order": 4,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          4,
+          0
+        ],
+        "maximal": 80,
+        "single_witness": 16,
+        "mean_overlap": 2.1376190476190478,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.3,
+        "order": 5,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          1,
+          1
+        ],
+        "maximal": 76,
+        "single_witness": 8,
+        "mean_overlap": 2.3123809523809524,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.35,
+        "order": 5,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          0,
+          0
+        ],
+        "maximal": 65,
+        "single_witness": 17,
+        "mean_overlap": 2.489047619047619,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.4,
+        "order": 5,
+        "admissible": true,
+        "span": 7,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 64,
+        "single_witness": 26,
+        "mean_overlap": 2.68,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.45,
+        "order": 5,
+        "admissible": true,
+        "span": 7,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 80,
+        "single_witness": 18,
+        "mean_overlap": 2.894761904761905,
+        "min_support": 1,
+        "interior": 1
+      },
+      {
+        "scale": 1.5,
+        "order": 6,
+        "admissible": true,
+        "span": 7,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 74,
+        "single_witness": 15,
+        "mean_overlap": 3.092857142857143,
+        "min_support": 1,
+        "interior": 2
+      },
+      {
+        "scale": 1.55,
+        "order": 6,
+        "admissible": true,
+        "span": 7,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 79,
+        "single_witness": 20,
+        "mean_overlap": 3.3085714285714287,
+        "min_support": 1,
+        "interior": 3,
+        "selected": true
+      },
+      {
+        "scale": 1.6,
+        "order": 6,
+        "admissible": true,
+        "span": 7,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 84,
+        "single_witness": 26,
+        "mean_overlap": 3.5176190476190476,
+        "min_support": 1,
+        "interior": 2
+      },
+      {
+        "scale": 1.65,
+        "order": 6,
+        "admissible": true,
+        "span": 7,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 101,
+        "single_witness": 41,
+        "mean_overlap": 3.735238095238095,
+        "min_support": 1,
+        "interior": 1
+      },
+      {
+        "scale": 1.7,
+        "order": 6,
+        "admissible": true,
+        "span": 7,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 102,
+        "single_witness": 40,
+        "mean_overlap": 3.9557142857142855,
+        "min_support": 1,
+        "interior": 0
+      }
+    ],
+    "37": [
+      {
+        "scale": 1.05,
+        "order": 4,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          23,
+          0
+        ],
+        "maximal": 53,
+        "single_witness": 13,
+        "mean_overlap": 1.598095238095238,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.1,
+        "order": 4,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          19,
+          0
+        ],
+        "maximal": 56,
+        "single_witness": 9,
+        "mean_overlap": 1.749047619047619,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.15,
+        "order": 4,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          13,
+          0
+        ],
+        "maximal": 59,
+        "single_witness": 17,
+        "mean_overlap": 1.9057142857142857,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.2,
+        "order": 4,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          6,
+          0
+        ],
+        "maximal": 66,
+        "single_witness": 12,
+        "mean_overlap": 2.0690476190476192,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.25,
+        "order": 4,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          0,
+          0
+        ],
+        "maximal": 59,
+        "single_witness": 6,
+        "mean_overlap": 2.2485714285714287,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.3,
+        "order": 5,
+        "admissible": true,
+        "span": 9,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 52,
+        "single_witness": 10,
+        "mean_overlap": 2.421904761904762,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.35,
+        "order": 5,
+        "admissible": true,
+        "span": 9,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 51,
+        "single_witness": 9,
+        "mean_overlap": 2.6152380952380954,
+        "min_support": 1,
+        "interior": 1
+      },
+      {
+        "scale": 1.4,
+        "order": 5,
+        "admissible": true,
+        "span": 9,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 55,
+        "single_witness": 10,
+        "mean_overlap": 2.800952380952381,
+        "min_support": 1,
+        "interior": 2
+      },
+      {
+        "scale": 1.45,
+        "order": 5,
+        "admissible": true,
+        "span": 9,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 60,
+        "single_witness": 10,
+        "mean_overlap": 3.0095238095238095,
+        "min_support": 1,
+        "interior": 3
+      },
+      {
+        "scale": 1.5,
+        "order": 5,
+        "admissible": true,
+        "span": 9,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 69,
+        "single_witness": 13,
+        "mean_overlap": 3.2214285714285715,
+        "min_support": 1,
+        "interior": 4,
+        "selected": true
+      },
+      {
+        "scale": 1.55,
+        "order": 6,
+        "admissible": true,
+        "span": 9,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 82,
+        "single_witness": 24,
+        "mean_overlap": 3.4404761904761907,
+        "min_support": 1,
+        "interior": 3
+      },
+      {
+        "scale": 1.6,
+        "order": 6,
+        "admissible": true,
+        "span": 9,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 85,
+        "single_witness": 30,
+        "mean_overlap": 3.6619047619047618,
+        "min_support": 1,
+        "interior": 2
+      },
+      {
+        "scale": 1.65,
+        "order": 6,
+        "admissible": true,
+        "span": 9,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 82,
+        "single_witness": 19,
+        "mean_overlap": 3.89,
+        "min_support": 1,
+        "interior": 1
+      },
+      {
+        "scale": 1.7,
+        "order": 6,
+        "admissible": true,
+        "span": 9,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 86,
+        "single_witness": 22,
+        "mean_overlap": 4.122857142857143,
+        "min_support": 1,
+        "interior": 0
+      }
+    ],
+    "58": [
+      {
+        "scale": 1.05,
+        "order": 3,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          63,
+          0
+        ],
+        "maximal": 109,
+        "single_witness": 34,
+        "mean_overlap": 1.458095238095238,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.1,
+        "order": 3,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          51,
+          0
+        ],
+        "maximal": 97,
+        "single_witness": 22,
+        "mean_overlap": 1.5928571428571427,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.15,
+        "order": 4,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          28,
+          0
+        ],
+        "maximal": 90,
+        "single_witness": 33,
+        "mean_overlap": 1.7333333333333334,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.2,
+        "order": 4,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          17,
+          1
+        ],
+        "maximal": 97,
+        "single_witness": 30,
+        "mean_overlap": 1.8747619047619049,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.25,
+        "order": 5,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          7,
+          0
+        ],
+        "maximal": 87,
+        "single_witness": 19,
+        "mean_overlap": 2.04,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.3,
+        "order": 5,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          2,
+          0
+        ],
+        "maximal": 87,
+        "single_witness": 19,
+        "mean_overlap": 2.2138095238095237,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.35,
+        "order": 5,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          1,
+          0
+        ],
+        "maximal": 87,
+        "single_witness": 9,
+        "mean_overlap": 2.3795238095238096,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.4,
+        "order": 5,
+        "admissible": true,
+        "span": 1,
+        "betti": [
+          1,
+          0,
+          0
+        ],
+        "maximal": 85,
+        "single_witness": 18,
+        "mean_overlap": 2.5623809523809524,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.45,
+        "order": 5,
+        "admissible": true,
+        "span": 2,
+        "betti": [
+          1,
+          0,
+          2
+        ],
+        "maximal": 86,
+        "single_witness": 23,
+        "mean_overlap": 2.7585714285714285,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.5,
+        "order": 5,
+        "admissible": true,
+        "span": 2,
+        "betti": [
+          1,
+          0,
+          2
+        ],
+        "maximal": 94,
+        "single_witness": 30,
+        "mean_overlap": 2.966666666666667,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.55,
+        "order": 5,
+        "admissible": true,
+        "span": 4,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 106,
+        "single_witness": 35,
+        "mean_overlap": 3.1604761904761904,
+        "min_support": 1,
+        "interior": 0
+      },
+      {
+        "scale": 1.6,
+        "order": 6,
+        "admissible": true,
+        "span": 4,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 121,
+        "single_witness": 47,
+        "mean_overlap": 3.3533333333333335,
+        "min_support": 1,
+        "interior": 1,
+        "selected": true
+      },
+      {
+        "scale": 1.65,
+        "order": 6,
+        "admissible": true,
+        "span": 4,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 131,
+        "single_witness": 54,
+        "mean_overlap": 3.559047619047619,
+        "min_support": 1,
+        "interior": 1
+      },
+      {
+        "scale": 1.7,
+        "order": 7,
+        "admissible": true,
+        "span": 4,
+        "betti": [
+          1,
+          0,
+          1
+        ],
+        "maximal": 115,
+        "single_witness": 49,
+        "mean_overlap": 3.7842857142857143,
+        "min_support": 1,
+        "interior": 0
+      }
+    ]
+  },
+  "warnings": [
+    "Some maximal intersections have a single witness.",
+    "Disconnected induced overlaps. Good-cover assumption is unverified."
+  ],
+  "faces": [
+    [
+      0,
+      6,
+      14,
+      25,
+      36
+    ],
+    [
+      0,
+      6,
+      25,
+      28
+    ],
+    [
+      0,
+      9,
+      14,
+      17
+    ],
+    [
+      0,
+      12,
+      13,
+      26
+    ],
+    [
+      0,
+      12,
+      17,
+      27
+    ],
+    [
+      0,
+      13,
+      25,
+      26
+    ],
+    [
+      0,
+      13,
+      25,
+      28
+    ],
+    [
+      0,
+      14,
+      17,
+      25
+    ],
+    [
+      1,
+      8,
+      15,
+      33
+    ],
+    [
+      1,
+      8,
+      22,
+      33
+    ],
+    [
+      1,
+      10,
+      11,
+      31
+    ],
+    [
+      1,
+      10,
+      16,
+      31
+    ],
+    [
+      1,
+      11,
+      22,
+      31,
+      33
+    ],
+    [
+      1,
+      15,
+      16,
+      29
+    ],
+    [
+      1,
+      15,
+      29,
+      33
+    ],
+    [
+      1,
+      16,
+      29,
+      31,
+      33
+    ],
+    [
+      2,
+      6,
+      14,
+      21,
+      36
+    ],
+    [
+      2,
+      7,
+      15,
+      21,
+      35
+    ],
+    [
+      2,
+      8,
+      15,
+      23
+    ],
+    [
+      2,
+      9,
+      14,
+      23,
+      34
+    ],
+    [
+      2,
+      14,
+      21,
+      34,
+      36
+    ],
+    [
+      2,
+      15,
+      23,
+      34
+    ],
+    [
+      2,
+      15,
+      23,
+      35
+    ],
+    [
+      2,
+      21,
+      34,
+      35
+    ],
+    [
+      2,
+      21,
+      35,
+      36
+    ],
+    [
+      3,
+      8,
+      22,
+      24
+    ],
+    [
+      3,
+      8,
+      23,
+      24
+    ],
+    [
+      3,
+      9,
+      17,
+      24,
+      27
+    ],
+    [
+      3,
+      11,
+      20,
+      22,
+      32
+    ],
+    [
+      3,
+      12,
+      17,
+      27
+    ],
+    [
+      3,
+      12,
+      20,
+      27
+    ],
+    [
+      3,
+      22,
+      24,
+      27
+    ],
+    [
+      4,
+      6,
+      18,
+      25,
+      28
+    ],
+    [
+      4,
+      6,
+      18,
+      28,
+      30
+    ],
+    [
+      4,
+      7,
+      16,
+      18,
+      30
+    ],
+    [
+      4,
+      10,
+      16,
+      30
+    ],
+    [
+      4,
+      10,
+      19,
+      30
+    ],
+    [
+      4,
+      13,
+      19,
+      25,
+      28
+    ],
+    [
+      4,
+      13,
+      19,
+      26
+    ],
+    [
+      4,
+      19,
+      28,
+      30
+    ],
+    [
+      5,
+      10,
+      11,
+      32
+    ],
+    [
+      5,
+      10,
+      19,
+      32
+    ],
+    [
+      5,
+      11,
+      20,
+      32
+    ],
+    [
+      5,
+      12,
+      20,
+      26
+    ],
+    [
+      5,
+      13,
+      19,
+      26
+    ],
+    [
+      5,
+      19,
+      26,
+      32
+    ],
+    [
+      5,
+      20,
+      26,
+      32
+    ],
+    [
+      6,
+      13,
+      25,
+      28
+    ],
+    [
+      6,
+      18,
+      21,
+      25
+    ],
+    [
+      6,
+      18,
+      21,
+      28
+    ],
+    [
+      6,
+      18,
+      21,
+      36
+    ],
+    [
+      6,
+      21,
+      25,
+      36
+    ],
+    [
+      7,
+      15,
+      29,
+      35
+    ],
+    [
+      7,
+      16,
+      29,
+      30
+    ],
+    [
+      7,
+      18,
+      21,
+      30
+    ],
+    [
+      7,
+      18,
+      21,
+      35
+    ],
+    [
+      8,
+      9,
+      23,
+      24
+    ],
+    [
+      8,
+      11,
+      22,
+      33
+    ],
+    [
+      8,
+      15,
+      22,
+      33
+    ],
+    [
+      8,
+      15,
+      23,
+      33
+    ],
+    [
+      8,
+      22,
+      23,
+      24,
+      33
+    ],
+    [
+      9,
+      14,
+      17,
+      34
+    ],
+    [
+      9,
+      17,
+      23,
+      34
+    ],
+    [
+      9,
+      23,
+      24,
+      34
+    ],
+    [
+      10,
+      11,
+      31,
+      32
+    ],
+    [
+      11,
+      22,
+      31,
+      32
+    ],
+    [
+      12,
+      26,
+      27
+    ],
+    [
+      13,
+      19,
+      25,
+      26
+    ],
+    [
+      15,
+      33,
+      35
+    ]
+  ],
+  "landmark_indices": [
+    1286,
+    838,
+    358,
+    1959,
+    617,
+    1817,
+    272,
+    64,
+    1089,
+    1274,
+    1102,
+    1719,
+    1963,
+    1124,
+    791,
+    381,
+    519,
+    1522,
+    157,
+    1240,
+    2089,
+    65,
+    1562,
+    896,
+    1508,
+    759,
+    1694,
+    1907,
+    507,
+    355,
+    280,
+    1243,
+    1713,
+    939,
+    779,
+    110,
+    343
+  ]
+}
