@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local reruns and predictions from the examples
+/atlas/rerun/
+/atlas_torch/rerun/
+/atlas_torch/demo/
+/atlas_torch/absolute/
+/atlas_torch/sensitivity/
+/atlas_torch/predictions.csv
+/atlas_cloud/my_cover/
+/atlas_cloud/my_train/
+/atlas_cloud/out_cover/
+/atlas_cloud/out_train/
+/atlas_cloud/saved_cover/
+/atlas_cloud/rerun_*/
+/atlas_cloud/rerun_benchmark.csv
+/atlas_cloud/reconstructed.csv
