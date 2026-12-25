@@ -1,0 +1,436 @@
+<!doctype html><html lang="ja"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>どのチャートを統合してもよいか ｜ 研究ノート</title><style>
+:root{--ink:#162e42;--green:#006a62;--muted:#455b69;--line:#cfdbde}
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:var(--ink);font:16px/1.87 'Yu Gothic','Meiryo',sans-serif;letter-spacing:.012em}
+main{background:white;max-width:1010px;margin:30px auto 60px;padding:clamp(20px,6vw,76px);box-shadow:0 4px 32px #172f4510;border-top:6px solid var(--green)}
+header,footer{font-size:13px;color:var(--green);letter-spacing:.08em;font-weight:700;display:flex;justify-content:space-between;gap:1em;flex-wrap:wrap}
+h1,h2,h3{line-height:1.45;letter-spacing:.01em;text-wrap:balance}h1{font-size:clamp(26px,4vw,42px);margin:22px 0 8px}
+.subtitle{font-size:1.13em;color:var(--muted);margin:0 0 2em}
+h2{font-size:1.55em;border-top:2px solid var(--ink);padding-top:18px;margin:2.4em 0 .9em;scroll-margin-top:12px}
+h3{font-size:1.22em;color:var(--green);margin:1.8em 0 .6em}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.91em}
+blockquote{border-left:4px solid var(--green);margin:1.4em 0;padding:.75em 1.25em;background:#edf7f4}
+blockquote p{margin:0}.lead{background:var(--ink);color:white;padding:1.3em 1.5em;border:0}
+.lead strong{color:#94e6d3}
+.tab{overflow-x:auto;margin:1.25em 0}table{border-spacing:0;border-collapse:collapse;width:100%;font-size:.9em;font-variant-numeric:tabular-nums;line-height:1.65}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;min-width:5em;vertical-align:top}th{background:#e6eeef;color:var(--ink)}tr:nth-child(even){background:#f8fafb}tr.em{background:#edf7f4}
+td[style*="right"]{white-space:nowrap}ol,ul{padding-left:1.6em}li{margin:.6em 0;padding-left:.3em}li::marker{color:var(--green);font-weight:700}
+sub{font-family:Georgia,serif;line-height:0;font-size:.8em}footer{border-top:1px solid var(--line);margin-top:48px;padding-top:18px}
+@media(max-width:720px){main{margin:0}body{font-size:15px}th,td{padding:8px}h2{font-size:1.34em}}
+@media print{@page{size:A4;margin:17mm}body{background:white;font-size:10pt}main{margin:0;box-shadow:none;padding:0;max-width:none}nav,footer{display:none}.tab{overflow:visible}h1,h2,h3{break-after:avoid}tr,blockquote,li{break-inside:avoid}.lead,.lead strong{color:var(--ink)}th,td{padding:5px}p{orphans:3;widows:3}a{text-decoration:none}}
+</style><body><main id="top"><header><span>多様体表現学習　 /　研究ノート 01</span><span>予備実験　・　検証用原稿</span></header><h1>どのチャートを統合してもよいか</h1>
+<p class="subtitle">交差の連結成分を記録するアトラス学習のための判定条件と予備実験</p>
+<p><strong>研究の問い</strong>　局所的な座標系をまとめるとき、どの重なりを区別して保存すれば、元の空間の穴を失わずにチャート数を減らせるか。さらに、再構成誤差が許すところで統合を止められるか。</p>
+<blockquote class="lead">
+<p><strong>暫定結論</strong>　被覆が既知なら、交差の成分とその包含関係から、安全に統合できるか判定できる。トーラスで最後まで統合すると平均8.35枚から3.25枚に減ったが、局所オートエンコーダの誤差は約7.7倍になった。次の評価対象を「許容誤差内で使える最少枚数」とする。</p>
+</blockquote><nav><a href="#s1">1　定義</a><a href="#s2">2　統合条件</a><a href="#s3">3　反例</a><a href="#s4">4　位相の検証</a><a href="#s5">5　再構成誤差</a><a href="#s6">6　有限標本</a><a href="#s7">7　次の実験</a></nav>
+<h2 id="s1">1　同じ「良い被覆」でも条件が違う</h2>
+<p>ここでチャートとは局所座標を学習する領域を指す。領域が可縮であるとは、その中で連続的に一点まで縮められることをいう。以降、空間 X は滑らかな多様体または有限単体複体の幾何学的実現、被覆は有限開被覆とする。すべての有限交差の連結成分数を有限と仮定する。開集合の連結成分は弧状連結で開であり、ここで扱う開集合は CW 複体のホモトピー型をもつ。</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>採用する条件</th>
+<th>空でない交差への要求</th>
+<th>保存する情報</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>通常の良い被覆</td>
+<td>チャート自身も、あらゆる交差も可縮</td>
+<td>通常の神経。添字集合ごとに単体を1つ置く</td>
+</tr>
+<tr>
+<td>成分ごとの条件</td>
+<td>チャート自身は可縮。2重以上は各連結成分が可縮</td>
+<td>多重神経。交差の成分ごとに単体を置き、どの面に接するかも記録する</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://arxiv.org/html/2602.22873v2">Paluzo-Hidalgo &amp; Ike, 2026, 定義2.1・結論</a> は後者の条件を採用し、被覆学習との統合を課題に挙げる。非連結な交差を許すと通常の神経だけでは情報を失う。例えば、円周を2本の開弧で覆い、重なりが2成分なら、頂点2個を結ぶ平行な2辺が円を表す。1辺にまとめると線分になる。</p>
+<p>この区別には既存の理論がある。<a href="https://arxiv.org/pdf/1801.07235">Fernández &amp; Minian, 系3.10</a> は有限複体の部分複体被覆について、<a href="https://link.springer.com/article/10.1007/s00454-025-00809-3">Ramras, 定理1.1・2.13</a> は開被覆を含む設定について、成分を区別した神経と元の空間の関係を示す。以下では可縮な成分に適用し、全次数での弱同値と CW 型からホモトピー同値を使う。</p>
+<h2 id="s2">2　統合を許可するための必要十分条件</h2>
+<h3>2.1　通常の良い被覆ではリンク条件になる</h3>
+<p>統合前が通常の良い被覆とする。領域 Uᵢ と Uⱼ を和集合 V に置き換え、残りの領域を一切動かさない。残りの添字の任意の部分集合 S に対して、U<sub>S</sub> を対応する交差とし、S が空なら U<sub>S</sub> = X とする。</p>
+<p><strong>命題1</strong>　統合後も通常の良い被覆となる必要十分条件は、すべての S について次が成り立つこと。</p>
+<blockquote>
+<p>A = Uᵢ ∩ U<sub>S</sub> と B = Uⱼ ∩ U<sub>S</sub> がともに空でなければ、A ∩ B も空でない。</p>
+</blockquote>
+<p><strong>証明</strong>　新しく調べる交差は V ∩ U<sub>S</sub> = A ∪ B のみ。一方が空なら条件は保たれる。両者が非空で交わらなければ和は非連結。交われば A、B、A ∩ B はすべて可縮なので、2集合の神経定理より和も可縮である。空の S は統合対象自身の交差を確認する。□</p>
+<p>これは通常の神経 K でのリンク条件 Lk<sub>K</sub>(i) ∩ Lk<sub>K</sub>(j) = Lk<sub>K</sub>({i,j}) と同じである。<a href="https://dattali.github.io/Publications/2012-ijcga-Blockers.pdf">Attali, Lieutier &amp; Salinas, 定理1</a> は、リンク条件が辺縮約時のホモトピー型保存に十分であることを示している。命題1の必要性は、あくまで良い被覆の維持という、より強い要件に対するもの。</p>
+<h3>2.2　交差が複数の成分に分かれる場合</h3>
+<p>統合前に成分ごとの条件が成り立つとする。各 S について A と B を上と同じように取り、次の二部多重グラフ G(S) を作る。</p>
+<ol>
+<li>左の頂点は A の連結成分、右の頂点は B の連結成分とする。</li>
+<li>A ∩ B の各連結成分につき、それを含む左右の頂点を1辺で結ぶ。</li>
+<li>孤立点も平行辺も残す。同じ頂点対を結ぶ2辺は長さ2の閉路を作る。</li>
+</ol>
+<p><strong>命題2</strong>　統合後に成分ごとの条件が保たれるための必要十分条件は次の2つである。</p>
+<ul>
+<li>G(∅) が木である。これは Uᵢ ∩ Uⱼ がちょうど1成分という条件に等しい。</li>
+<li>空でないすべての S で G(S) が森、すなわち閉路を含まないグラフである。空グラフも許す。</li>
+</ul>
+<p><strong>証明</strong>　A ∪ B を A と B の各連結成分で覆う。各成分は開かつ可縮で、同じ側の異なる成分は交わらない。異なる側の2成分の交差は可縮な成分の非交和であり、3重交差はない。この被覆の多重神経はまさに G(S) である。よって A ∪ B は G(S) とホモトピー同値。有限グラフの各成分が可縮であることは森であることと同値で、統合領域自体にはさらに連結性が必要となる。□</p>
+<p><strong>実装上の帰結</strong>　辺の両端が既に同一の連結成分なら拒否する。そうでなければ成分を併合する。各 G(S) の連結成分が、新しい交差の成分になる。面への包含写像も一緒に更新すれば、以後も同じ判定を繰り返せる。1候補の閉路検出は、関連する頂点・辺の総数を L として互いに素な集合のデータ構造で実装できる。試作コードは簡明さを優先して候補ごとに全添字集合を走査する。交差の次数や総数に対する定数時間の主張はしない。</p>
+<p><strong>保証の境界</strong>　この証明は集合の厳密な和を使う。ゲートの再学習で他の領域が変わる場合、一般の分割、初期被覆の正しさ、学習した座標写像の単射性、理論上の最少枚数への到達は保証しない。直前の被覆を丸ごと保存すれば、その時点への巻き戻しは安全である。</p>
+<h2 id="s3">3　何を見落とすと失敗するか</h2>
+<h3>四面体の境界で、元の統合条件をすべて通る例</h3>
+<p>四面体の境界を球面に写し、頂点 0, 1, 2, 3 の開星を U₀, U₁, U₂, U₃ とする。開星は、その頂点の重心座標が正である点全体。すべての3重交差が可縮で、4重交差は空である。</p>
+<p>元の提案では、2重交差が連結であり、コサイクル誤差が小さく、遷移が低歪みのアフィン変換に近いことを要求していた。この例では <strong>3条件を同時に満たせる</strong>。U₀ ∪ U₁ の外の辺 23 上に投影点を取り、そこからの同一のステレオ投影を両チャートに制限する。遷移は恒等写像で歪みはなく、残る領域も通常の座標を選べば、厳密な遷移写像のコサイクル誤差は0となる。</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>操作</th>
+<th>交差の状態</th>
+<th style="text-align:right">通常の神経の β₂</th>
+<th style="text-align:right">多重神経の β₂</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最初の4枚</td>
+<td>各3重交差は1成分</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>0 と 1 を統合して3枚</td>
+<td>残る3重交差に2成分</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>さらに 2 と 3 を統合</td>
+<td>2重交差の中にループが生じる</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+</tr>
+</tbody>
+</table></div>
+<p>最初の統合は命題1では拒否、命題2では許可される。2回目は、残った1枚との交差で平行な2辺が生じ、命題2でも拒否される。最後の行は拒否を無視した対照例である。球面そのものが変わるわけではない。</p>
+<h3>大域的なベッチ数が一致しても見逃す例</h3>
+<p>同じ四面体境界に頂点4を加えて錐を作る。空間は3次元球体で可縮である。上の2回の統合を強行すると、U₀ ∪ U₁ と U₂ ∪ U₃ の交差には β₁ = 1 の穴が残る。それでも多重神経全体の正の次数のベッチ数はすべて0で、元の空間と一致する。このため各交差を元のメッシュから直接検査した。さらに錐の頂点を上下2つにした懸垂では、同じ操作で β₃ が1から0に変わる。</p>
+<p>4次元単体の境界 S³ では、最初の統合後に4重交差のみが2成分となる例も得た。3重以下だけ調べる手法は次の危険な統合を見逃す。以上はすべて自動テストに含めた。</p>
+<h2 id="s4">4　既知の被覆による予備実験</h2>
+<h3>設計</h3>
+<p>円周は12角形、球面は正八面体の各面を4分割して球面に射影した18頂点のメッシュ、トーラスは周期境界の6×6格子を三角形分割し、2つの単位円の直積として4次元に埋め込んだ。各頂点の開星を初期チャートにした。各交差は単体の開星または空集合となるため、出発点の良い被覆を確認できる。メッシュと所属情報は既知である。</p>
+<ul>
+<li>各最大単体内に一様な重心座標を生成し、曲面に射影した。学習用32点、評価用64点を各最大単体から独立に抽出した。曲面上での面積一様標本とは異なる。</li>
+<li>統合候補の和集合で局所PCAを当てはめ、学習点の1座標当たりの平均二乗誤差（MSE）が小さい順に調べた。許可された最初の候補を採用し、候補が尽きるまで反復した。別途、ランダム順でも実施した。</li>
+<li>比較した条件は通常のリンク条件、成分ごとの閉路検査、統合する2領域の交差が1成分という条件だけの3種類。最後は簡易対照であり、既存手法の完全な再実装ではない。</li>
+<li>各条件・各順序・各空間で乱数シード0〜19。総計360経路、7,095状態。シードを変えても同じメッシュを使い、20個の独立した多様体を測ったわけではない。</li>
+<li>多重神経で各面への包含関係から境界行列を作り、係数体 F<sub>2</sub> で階数を計算した。目標の (β₀, β₁, β₂) は円周 (1,1,0)、球面 (1,0,1)、トーラス (1,2,1)。</li>
+<li>独立の検査では、各交差に対し所属する各チャートから元の頂点を1つずつ選び、それらが共通の面に載る組だけを残した。各組の開星がその交差を覆う。この細かい被覆での任意の交差は空か単体の開星であり、神経のホモロジーから実際の交差の成分数と穴を求められる。</li>
+<li>小さな5角形・四面体境界・八面体境界では、2つの判定規則それぞれで到達可能な分割を列挙した。計1,068件の次の統合候補を元の図形から検査し、判定の不一致は0件。ここでは交差の検査に現れる複体はグラフまたは曲面の部分複体であり、連結な閉曲面の真部分複体はグラフへ潰せる。一般の空間でベッチ数の消失から可縮性を導くことはできない。</li>
+</ul>
+<h3>枚数と位相</h3>
+<p>PCA順で停止した時点の結果。各欄は20シードの平均または一致したシードの数。多重神経の辺数は、領域対ごとに遷移を成分別に保存するときの遷移数を示す。1つの領域対に複数の辺があり得る。</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>空間</th>
+<th>判定</th>
+<th style="text-align:right">平均枚数</th>
+<th style="text-align:right">平均辺数</th>
+<th style="text-align:right">多重神経の一致</th>
+<th style="text-align:right">通常の神経の一致</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>円周</td>
+<td>リンク</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">20/20</td>
+<td style="text-align:right">20/20</td>
+</tr>
+<tr>
+<td>円周</td>
+<td>閉路検査</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">20/20</td>
+<td style="text-align:right">0/20</td>
+</tr>
+<tr>
+<td>円周</td>
+<td>2領域のみ</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">20/20</td>
+<td style="text-align:right">0/20</td>
+</tr>
+<tr>
+<td>球面</td>
+<td>リンク</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">20/20</td>
+<td style="text-align:right">20/20</td>
+</tr>
+<tr>
+<td>球面</td>
+<td>閉路検査</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">20/20</td>
+<td style="text-align:right">0/20</td>
+</tr>
+<tr>
+<td>球面</td>
+<td>2領域のみ</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0/20</td>
+<td style="text-align:right">0/20</td>
+</tr>
+<tr>
+<td>トーラス</td>
+<td>リンク</td>
+<td style="text-align:right">8.35</td>
+<td style="text-align:right">25.05</td>
+<td style="text-align:right">20/20</td>
+<td style="text-align:right">20/20</td>
+</tr>
+<tr>
+<td>トーラス</td>
+<td>閉路検査</td>
+<td style="text-align:right">3.25</td>
+<td style="text-align:right">9.75</td>
+<td style="text-align:right">20/20</td>
+<td style="text-align:right">0/20</td>
+</tr>
+<tr>
+<td>トーラス</td>
+<td>2領域のみ</td>
+<td style="text-align:right">3.25</td>
+<td style="text-align:right">9.75</td>
+<td style="text-align:right">20/20</td>
+<td style="text-align:right">0/20</td>
+</tr>
+</tbody>
+</table></div>
+<p>閉路検査の最終状態で、成分を区別しない読み出しはすべて失敗した。ランダム順のトーラスでは、平均枚数はリンク条件8.10、閉路検査3.15だった。単にチャート数を減らせるかという問いでは両者の要求が異なる。普通の神経を使う下流処理で、成分別の結果をそのまま代用してはならない。</p>
+<h3>なぜトーラスでは2領域だけの検査と差がなかったか</h3>
+<p>この実験のように連結な閉曲面の三角形分割から始め、成分ごとの条件を保ってきた場合に限る。各辺は初めにちょうど2枚の三角形に属する。1成分の交差を統合すると、その辺に付いた2枚が消える。隣接する辺は G({k}) の木ごとに1辺にまとまる。頂点が r 個ある木では旧辺が持つ 2r 個の面との接続のうち 2(r−1) 個が消え、2個が残る。したがって各辺が2枚の三角形に属する性質は帰納的に維持される。</p>
+<p>このとき統合対象の辺に付く三角形は2枚しかないため、閉路の原因は平行な2辺に限られる。それは2枚の三角形の境界が3辺とも同じという意味である。その2枚の和と、全三角形の和は、ともに F<sub>2</sub> 上の2サイクルになる。β₂ = 1 で3次元セルがないため、両者は一致する。よって三角形はこの2枚しかなく、連結性から頂点3個・辺3本の球面となる。トーラスでは起こらない。</p>
+<p><strong>含意</strong>　今回のトーラス上で、2領域検査に対する閉路検査の優位を主張する根拠はない。両者の差を調べるには、高次交差がある被覆や3次元の例が向く。上の議論は指定の初期被覆と統合操作に依存する。</p>
+<h2 id="s5">5　チャートを減らしたときの再構成誤差</h2>
+<p>PCA順の経路から数通りの被覆を選び、各チャートで別々に小型のオートエンコーダを学習した。入力次元 D、幅16、潜在次元 d、幅16、出力次元 D の全結合網で、2つの隠れ層は tanh、潜在層・出力層は線形とした。d は円周で1、曲面で2。各チャートで学習平均を引き、Adam、バッチ64、800回更新、学習率は最初の640回が0.005、以降0.001。同一シード・同一空間で初期重みを揃えた。</p>
+<p>評価点ごとに、その点を含む全チャートの1座標当たりMSEを平均し、最後に全評価点で平均した。所属が既知の局所再構成誤差であり、ゲートによる選択や学習した遷移の精度は測っていない。値は20シードの平均 ± 標本標準偏差。</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>空間</th>
+<th>停止点・判定</th>
+<th style="text-align:right">平均枚数</th>
+<th style="text-align:right">評価MSE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>円周</td>
+<td>リンクで停止</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">0.00117 ± 0.00053</td>
+</tr>
+<tr class="em">
+<td>円周</td>
+<td>閉路検査で停止</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">0.00249 ± 0.00115</td>
+</tr>
+<tr>
+<td>球面</td>
+<td>リンクで停止</td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">0.00409 ± 0.00216</td>
+</tr>
+<tr class="em">
+<td>球面</td>
+<td>閉路検査で停止</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">0.00638 ± 0.00403</td>
+</tr>
+<tr>
+<td>トーラス</td>
+<td>リンクで9枚</td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">0.00524 ± 0.00234</td>
+</tr>
+<tr>
+<td>トーラス</td>
+<td>閉路検査で9枚</td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">0.00518 ± 0.00184</td>
+</tr>
+<tr>
+<td>トーラス</td>
+<td>リンクで停止</td>
+<td style="text-align:right">8.35</td>
+<td style="text-align:right">0.00700 ± 0.00394</td>
+</tr>
+<tr>
+<td>トーラス</td>
+<td>閉路検査で各シードのリンク停止枚数に合わせる</td>
+<td style="text-align:right">8.35</td>
+<td style="text-align:right">0.00610 ± 0.00267</td>
+</tr>
+<tr>
+<td>トーラス</td>
+<td>閉路検査で6枚</td>
+<td style="text-align:right">6</td>
+<td style="text-align:right">0.01371 ± 0.00473</td>
+</tr>
+<tr class="em">
+<td>トーラス</td>
+<td>閉路検査で停止</td>
+<td style="text-align:right">3.25</td>
+<td style="text-align:right">0.05425 ± 0.01914</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>同じ枚数での比較</strong>　トーラス9枚で「閉路検査 − リンク」の平均差は −0.000061。対応のあるシード差の参考95% t 区間は [−0.000584, 0.000462] で、改善の証拠は弱い。5回で改善、11回で同値、4回で悪化した。比較は探索的で、多重比較の補正はしていない。同じ9枚で閉路検査を使うと通常の神経のベッチ数が合ったのは11回、多重神経では20回だった。</p>
+<p><strong>停止時の比較</strong>　トーラスでの平均MSEの比は 0.05425 / 0.00700 ≈ 7.75。全20シードで悪化した。チャート当たりのモデルを固定したため、総パラメータ数も変わっている。枚数とモデル容量の影響は未分離である。</p>
+<h2 id="s6">6　有限標本で判断を保留する条件</h2>
+<h3>6.1　観測しなかった交差を「空」と扱う危険</h3>
+<p>四面体の境界で、各標本が面 012、013、023、123 のどれかの内部から独立に出るとする。最後の面の確率を p、残りは各 (1−p)/3 とした。各点から分かるのは所属チャートの3添字で、観測した面とその部分面だけから最初の神経を作る。</p>
+<p>0 と 1 の統合後に 2 と 3 の統合も許すと失敗となる。面が足りず統合自体が候補にない場合は見送りとした。観測済み面の集合は16通りなので、確率を1標本ずつ更新すると乱数なしで失敗確率が出せる。候補が成立したとき、この例で2回目を拒否できるのは4面すべてを観測した場合だけである。面を1つ見落とすと、平行な2辺のどちらかが消えるか、端点が分離する。</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>面123の確率</th>
+<th style="text-align:right">20点</th>
+<th style="text-align:right">100点</th>
+<th style="text-align:right">300点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25%</td>
+<td style="text-align:right">1.268%</td>
+<td style="text-align:right">0.001%未満</td>
+<td style="text-align:right">0.001%未満</td>
+</tr>
+<tr>
+<td>5%</td>
+<td style="text-align:right">35.953%</td>
+<td style="text-align:right">0.592%</td>
+<td style="text-align:right">0.001%未満</td>
+</tr>
+<tr>
+<td>1%</td>
+<td style="text-align:right">81.792%</td>
+<td style="text-align:right">36.603%</td>
+<td style="text-align:right">4.904%</td>
+</tr>
+</tbody>
+</table></div>
+<p>表は全試行に対する危険な統合の許可確率。一般にも、初期被覆が既知の通常の良い被覆で、所属に誤りがなく、極大単体 F 個の各出現確率が少なくとも pₘᵢₙ なら、n 点の独立標本でどれかを見落とす確率は和事象の上界より F exp(−n pₘᵢₙ) 以下である。例えば F = 4、pₘᵢₙ = 0.01 なら439点で上界は5%を下回る。初期神経が正しければ、その後の厳密な和集合の更新は命題2に従って追跡できる。</p>
+<h3>6.2　ノイズを入れた場合の小規模な検証</h3>
+<p>球面と、そこから面123の内部を取り除いた閉円板を比較する。球面では2回目の統合を拒否し、円板では許可するのが正解。両方とも初期被覆は通常の良い被覆とする。球面での p は1%、円板では0%とし、各観測が確率 η = 2% で一様な4面のラベルに置き換わると仮定した。元と同じラベルを引く場合もある。</p>
+<p>ある面の出現回数は、その面が存在しなければ Bin(n, 0.005)、存在すれば Bin(n, q) で q ≥ 0.0148 となる。二項分布の両端を使い、存在しない面を「あり」とする確率と、存在する面を「なし」とする確率を、それぞれ最大 0.05/4 にした。どちらともいえない面が1つでもあれば統合判断を保留する。例えば n = 1,000 なら6回以下は「なし」、12回以上は「あり」、7〜11回は保留である。</p>
+<p>1面について真の状態は一方だけなので、4面について和を取ると、1つでも誤分類を確定する確率は5%以下になる。これは<strong>保留を含む全試行での上界</strong>であり、回答した試行だけでの誤答率とは異なる。あらかじめ固定した標本数での保証で、任意の時点で繰り返し検定する場合には適用できない。</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>標本数</th>
+<th>対象</th>
+<th style="text-align:right">1回観測で確定する方法の誤判定</th>
+<th style="text-align:right">保留ありの誤判定</th>
+<th style="text-align:right">保留した割合</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>100</td>
+<td>球面</td>
+<td style="text-align:right">22.630%</td>
+<td style="text-align:right">0.000%</td>
+<td style="text-align:right">93.934%</td>
+</tr>
+<tr>
+<td>100</td>
+<td>円板</td>
+<td style="text-align:right">39.248%</td>
+<td style="text-align:right">0.210%</td>
+<td style="text-align:right">99.790%</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>球面</td>
+<td style="text-align:right">0.000%</td>
+<td style="text-align:right">0.854%</td>
+<td style="text-align:right">18.662%</td>
+</tr>
+<tr>
+<td>1,000</td>
+<td>円板</td>
+<td style="text-align:right">99.368%</td>
+<td style="text-align:right">0.472%</td>
+<td style="text-align:right">23.128%</td>
+</tr>
+<tr>
+<td>2,000</td>
+<td>球面</td>
+<td style="text-align:right">0.000%</td>
+<td style="text-align:right">0.828%</td>
+<td style="text-align:right">0.660%</td>
+</tr>
+<tr>
+<td>2,000</td>
+<td>円板</td>
+<td style="text-align:right">99.988%</td>
+<td style="text-align:right">0.750%</td>
+<td style="text-align:right">0.700%</td>
+</tr>
+</tbody>
+</table></div>
+<p>各条件50,000回のシミュレーション。0.000% は試行内で0回の意味。球面の誤判定は危険な許可、円板の誤判定は不要な拒否を表す。標本が少ないと、保留によって誤判定を減らす代わりにほとんど処理が進まない。</p>
+<p><strong>適用上の限界</strong>　候補面のリスト、最大交差次数、最小確率、ノイズモデルが既知である。連続座標の測定ノイズや、学習中に変化するゲートを扱った結果ではない。任意の点群から可縮性を認証できたとはいえない。</p>
+<h2 id="s7">7　先行研究と次の実験</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>先行研究</th>
+<th>既に扱われていること</th>
+<th>ここで比較したい点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/pdf/1912.10094">Schonsheck ほか, Chart Auto-Encoders</a></td>
+<td>チャートの過剰初期化と不要なものの削減</td>
+<td>削減した後の高次交差を検査する効果</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/pdf/2110.00429">Cohn ほか, Topologically-Informed Atlas Learning</a></td>
+<td>2領域の交差の連結性と長い atomic cycle の検査</td>
+<td>ほかの領域と同時に重なる部分での破綻</td>
+</tr>
+<tr>
+<td><a href="https://proceedings.mlr.press/v267/scoccola25a.html">Scoccola・Lim・Harrington, ICML 2025</a></td>
+<td>ShapeDiscover による被覆最適化とホモロジーの復元</td>
+<td>成分ごとの包含関係を保持した圧縮</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/html/2602.22873v2">Paluzo-Hidalgo &amp; Ike, 2026</a></td>
+<td>チャート別の学習と成分ごとの向き付け情報</td>
+<td>被覆変更後の遷移写像を検証する方法</td>
+</tr>
+</tbody>
+</table></div>
+<p>リンク条件・多重神経・二項検定は既存の道具である。命題1と2はこれらの理論から導いた実装用の系として扱う。今回照合した論文の範囲では、この統合判定を局所AEの誤差制約と組み合わせた同一の実験までは確認できなかった。先取性は未確定である。</p>
+<h3>次に検証する仮説</h3>
+<p><strong>同一の再構成誤差上限の下で、交差の成分を保存すると必要なチャート数を減らせるか。</strong>　トーラスの9枚と6枚の間で誤差が大きく変わったため、まず7〜9枚付近で検証する。球面と円板の誤判定も同じ実験とは分けて追う。</p>
+<ol>
+<li><strong>データを分ける。</strong> 新しいメッシュと未使用シードで、学習・停止判定・最終評価を独立にする。今回の評価値は探索に使ったので、次の検証用データに再利用しない。</li>
+<li><strong>許容誤差を先に決める。</strong> 例として、各シードでリンク条件の停止点における検証MSEの1.10倍を予算にする。倍率は次の実験に向けた案である。比較用に1.00倍、1.25倍も事前に固定する。</li>
+<li><strong>統合と巻き戻しを実装する。</strong> 位相条件を満たす候補だけ局所AEを再学習する。平均誤差に加えて各領域の上位5%の誤差や接空間上のヤコビアンの最小特異値を監視する。予算を超えれば前の被覆全体に戻す。任意の再分割には別の検証が要る。</li>
+<li><strong>同じ条件で比較する。</strong> 固定枚数、リンク条件、閉路検査、2領域のみを共通の初期被覆・モデル・学習予算で比較する。総パラメータ数を揃える対照も置く。比較の主指標は予算内で到達した枚数、副指標は交差の欠陥率、保留率、成分別の遷移数、計算時間とする。</li>
+<li><strong>仮説を棄却する場合も決める。</strong> 新しいデータで枚数が減らない、誤差予算を超える、または成分を記録するコストが削減効果を相殺するなら、圧縮の利点を主張しない。代わりに、どの状況で通常の神経が誤るかを切り分ける。</li>
+</ol>
+<h3>再現用データ</h3>
+<p>付属の実験一式には、全統合履歴、各シードの再構成誤差、有限標本の厳密計算、ノイズ実験、7件の自動テストを収録した。Python 3.9.13 と NumPy 1.24.2 を使い、CPU上で実行した。既存CAEや ShapeDiscover の性能を直接比較した結果、実データでの性能、学習中の動的分割はまだ含まれない。</p>
+<footer><span>交差の連結成分とチャート統合</span><a href="#top">先頭に戻る ↑</a></footer></main></body></html>
