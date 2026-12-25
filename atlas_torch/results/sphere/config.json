@@ -1,0 +1,28 @@
+{
+  "spaces": [
+    "sphere"
+  ],
+  "seed": 100,
+  "seeds": 20,
+  "steps": 480,
+  "gate_steps": 700,
+  "hidden": 16,
+  "width": 4,
+  "train": 32,
+  "val": 48,
+  "test": 64,
+  "factors": [
+    1.0,
+    1.1,
+    1.25
+  ],
+  "budget": null,
+  "tail_factor": 1.25,
+  "device": "cpu",
+  "out": "results\\sphere",
+  "save_all": false,
+  "save_factor": "1.1",
+  "python": "3.12.9",
+  "numpy": "2.2.6",
+  "torch": "2.8.0+cpu"
+}
