@@ -2,8 +2,12 @@
 from dataclasses import dataclass
 import numpy as np
 import torch
-from cae import train_gate, train_experts, LocalBank, ChartAE, membership
-from topology import Topology
+if __package__:
+    from .cae import train_gate, train_experts, LocalBank, ChartAE, membership
+    from .topology import Topology
+else:
+    from cae import train_gate, train_experts, LocalBank, ChartAE, membership
+    from topology import Topology
 
 
 @dataclass(frozen=True)

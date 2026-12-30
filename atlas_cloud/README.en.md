@@ -2,6 +2,8 @@
 
 [日本語](README.md) · **English** · [Project overview](../README.en.md) · [Results and limitations](REPORT.en.md) · [All 70 trials](results/benchmark.csv)
 
+To use `cloud.pt` for compression and independent reconstruction, see the [feature codec guide](../docs/codec.en.md). The prediction CSV below is for inspecting the codes and reconstructions together.
+
 This standalone version of the PyTorch chart autoencoder (CAE) includes a [cover estimator](cover.py) for point clouds. Supply coordinates alone. The estimator needs no mesh, chart memberships, intrinsic dimension, or target Betti numbers.
 
 ## Quick start

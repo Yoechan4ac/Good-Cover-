@@ -6,7 +6,10 @@ import csv
 import json
 import numpy as np
 from scipy.spatial import cKDTree
-from cover import fit_cover, read_points
+if __package__:
+    from .cover import fit_cover, read_points
+else:
+    from cover import fit_cover, read_points
 
 
 def split_rows(points, seed):
@@ -87,17 +90,26 @@ def samples(cover, heldout=None, device="cpu"):
     return CloudSample(tensor(z), tensor(cover.weights[ids]), cover.active[ids], ids)
 
 
-def train_cloud(cover, val_points, test_points, args):
+def train_cloud(cover, val_points, test_points, args, *, verbose=True, score_features=None):
     import torch
-    from control import Learner, Limits
-    from run import choose, evaluate_model, save_rows
-    from cae import ChartAE
+    if __package__:
+        from .control import Learner, Limits
+        from .run import choose, evaluate_model, save_rows
+        from .cae import ChartAE
+    else:
+        from control import Learner, Limits
+        from run import choose, evaluate_model, save_rows
+        from cae import ChartAE
     torch.set_num_threads(1)
     surface = CloudMesh(cover.points[cover.landmarks], cover.faces, cover.latent, args.seed)
     train = samples(cover, device=args.device)
     val = samples(cover, val_points, args.device)
     learner = Learner(surface, train, val, args.steps, args.gate_steps, args.hidden)
     top = learner.top
+    if score_features is not None:
+        # Optional training-only PCA projection for ranking merge proposals.
+        # Experts, gates and validation still use the full feature vectors.
+        top.samples = score_features[:, None, :]
     link = top.path("link")
     forest = top.path("forest")
     ref = link[min(link)]
@@ -145,8 +157,9 @@ def train_cloud(cover, val_points, test_points, args):
                 writer.writerow([i, " ".join(map(str,np.flatnonzero(row)))])
     (args.out/"training.json").write_text(json.dumps(info, indent=2, allow_nan=False),
                                            encoding="utf-8")
-    print("CAE",src,"initial",top.n,"reference",ref.k,"selected",info.get("final_charts"),
-          "test ratio",info.get("test_ratio"))
+    if verbose:
+        print("CAE",src,"initial",top.n,"reference",ref.k,"selected",info.get("final_charts"),
+              "test ratio",info.get("test_ratio"))
     return info
 
 

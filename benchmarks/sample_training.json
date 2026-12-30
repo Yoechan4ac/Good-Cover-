@@ -1,0 +1,174 @@
+{
+  "method": "cae",
+  "seed": 100,
+  "bits": 10,
+  "standardize": false,
+  "input_shape": [
+    3072,
+    128
+  ],
+  "sampled_rows": 3072,
+  "distinct": 3072,
+  "train_rows": 2150,
+  "validation_rows": 461,
+  "test_rows": 461,
+  "features": 128,
+  "latent": 6,
+  "training_rank_hint": 6,
+  "charts": 7,
+  "model_bytes": 190018,
+  "decoder_bytes": 37676,
+  "initial_charts": 38,
+  "betti": [
+    1,
+    2,
+    1
+  ],
+  "topology_certified": false,
+  "warnings": [
+    "Some maximal intersections have a single witness.",
+    "Disconnected induced overlaps. Good-cover assumption is unverified.",
+    "The original CAE test budget was exceeded."
+  ],
+  "training": {
+    "source": "fine",
+    "seed": 100,
+    "betti": [
+      1,
+      2,
+      1
+    ],
+    "initial_charts": 38,
+    "reference_charts": 12,
+    "reference_validation": {
+      "local": 7.95621837598518e-06,
+      "routed": 4.2489359657338355e-06,
+      "tail": 3.0227692175483553e-05,
+      "hit": 1.0
+    },
+    "limits": {
+      "local": 8.751840213583699e-06,
+      "routed": 4.673829562307219e-06,
+      "tail": 3.778461521935444e-05
+    },
+    "trained_experts": 55,
+    "units": "normalized",
+    "ambient": 128,
+    "latent": 6,
+    "input_scale": 11.327519708275158,
+    "train_unique": 2150,
+    "val_unique": 461,
+    "test_unique": 461,
+    "steps": 480,
+    "gate_steps": 700,
+    "hidden": 16,
+    "width": 4,
+    "torch": "2.8.0+cpu",
+    "final_charts": 7,
+    "groups": [
+      [
+        0,
+        7,
+        19,
+        30
+      ],
+      [
+        1,
+        2,
+        8,
+        32,
+        34,
+        36
+      ],
+      [
+        3,
+        10,
+        15,
+        23,
+        24,
+        28,
+        29,
+        31
+      ],
+      [
+        4,
+        6,
+        12,
+        17,
+        27,
+        35,
+        37
+      ],
+      [
+        5,
+        11,
+        13,
+        18,
+        22,
+        26,
+        33
+      ],
+      [
+        9,
+        25
+      ],
+      [
+        14,
+        16,
+        20,
+        21
+      ]
+    ],
+    "final_betti": [
+      1,
+      2,
+      1
+    ],
+    "validation": {
+      "local": 6.489096320947861e-06,
+      "routed": 4.593049197865184e-06,
+      "tail": 3.0921575065197736e-05,
+      "hit": 1.0
+    },
+    "test": {
+      "local": 7.610018319840969e-06,
+      "routed": 4.469035047804937e-06,
+      "tail": 4.379978155258059e-05,
+      "hit": 1.0
+    },
+    "validation_ratio": 0.9827164505326639,
+    "test_ratio": 1.1591961780821576,
+    "test_ok": false
+  },
+  "test": {
+    "rmse": 0.015633156204534208,
+    "mae": 0.011029764725691255,
+    "max_abs": 0.12147635221481323,
+    "relative_l2": 0.015626548922076315,
+    "mean_cosine": 0.999877219328031,
+    "cosine_rows": 461,
+    "shape": [
+      461,
+      128
+    ],
+    "source_dtype": "float32",
+    "dtype": "float32",
+    "kind": "cae",
+    "latent": 6,
+    "charts": 7,
+    "route": "auto",
+    "bits": 10,
+    "max_error": null,
+    "model_required": false,
+    "decoder_bytes": 37676,
+    "weight_bits": 16,
+    "array_bytes": 236032,
+    "decoded_bytes": 236032,
+    "archive_bytes": 41524,
+    "bits_per_value": 5.629609544468547,
+    "compression_ratio": 5.684230806280705,
+    "ratio_vs_float32": 5.684230806280705,
+    "first_use_bytes": 41524,
+    "first_use_ratio": 5.684230806280705
+  }
+}

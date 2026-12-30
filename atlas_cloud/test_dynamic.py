@@ -3,12 +3,20 @@ from pathlib import Path
 import unittest
 import numpy as np
 import torch
-from cae import ChartAE, train_experts
-from control import Controller, Learner, Limits, Scores, measure
-from nerve import ordinary, betti, forest_ok, merge
-from run import evaluate_model, choose
-from surfaces import mesh, TARGET
-from topology import Topology
+if __package__:
+    from .cae import ChartAE, train_experts
+    from .control import Controller, Learner, Limits, Scores, measure
+    from .nerve import ordinary, betti, forest_ok, merge
+    from .run import evaluate_model, choose
+    from .surfaces import mesh, TARGET
+    from .topology import Topology
+else:
+    from cae import ChartAE, train_experts
+    from control import Controller, Learner, Limits, Scores, measure
+    from nerve import ordinary, betti, forest_ok, merge
+    from run import evaluate_model, choose
+    from surfaces import mesh, TARGET
+    from topology import Topology
 
 
 class TopologyTests(unittest.TestCase):

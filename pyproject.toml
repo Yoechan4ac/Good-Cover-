@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "goodcover-codec"
+version = "0.1.0"
+description = "Local chart compression and reconstruction of feature tensors"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3"]
+
+[project.optional-dependencies]
+train = ["scipy>=1.10,<2"]
+cae = ["scipy>=1.10,<2", "torch>=2.6,<3"]
+benchmark = ["scikit-learn>=1.5,<2"]
+
+[project.scripts]
+goodcover = "goodcover.cli:main"
+
+[project.gui-scripts]
+goodcover-gui = "goodcover.gui:main"
+
+[tool.setuptools]
+packages = ["goodcover", "atlas_cloud"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "atlas_cloud"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E9", "F", "I", "B"]

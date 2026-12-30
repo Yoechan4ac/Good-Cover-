@@ -3,6 +3,13 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
+.ruff_cache/
+*.egg-info/
+/build/
+/dist/
+*.gcm
+*.gcz
+/demo_run/
 
 # Local reruns and predictions from the examples
 /atlas/rerun/

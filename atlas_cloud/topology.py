@@ -2,7 +2,10 @@
 from collections import deque
 from dataclasses import dataclass
 import numpy as np
-from nerve import ordinary, merge, allowed, indices, geometry_check, validate, betti
+if __package__:
+    from .nerve import ordinary, merge, allowed, indices, geometry_check, validate, betti
+else:
+    from nerve import ordinary, merge, allowed, indices, geometry_check, validate, betti
 
 
 def canonical(blocks):
@@ -37,7 +40,8 @@ class Topology:
             # A row of training data is an observed point, not a maximal simplex.
             self.vertex_facets = [set(np.flatnonzero(train.active[:, v]).tolist())
                                   for v in range(self.n)]
-        self.samples = train.x.cpu().numpy().astype(np.float64)
+        x = train.x if isinstance(train.x, np.ndarray) else train.x.cpu().numpy()
+        self.samples = np.asarray(x, dtype=np.float64)
         self.scores = {}
         self.history = {}
         self.audit(self.start)

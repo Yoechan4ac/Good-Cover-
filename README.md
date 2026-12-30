@@ -1,10 +1,39 @@
-# Good Cover － 点群からの初期被覆とチャートの分割・統合
+# Good Cover － 特徴量の圧縮・復元と点群のチャート学習
 
 **日本語** · [English](README.en.md)
 
+**[特徴量を圧縮・復元する](docs/codec.md)** · [Windows 版の操作](docs/windows-ja.txt) · [200件の比較結果](benchmarks/README.md) · [ファイル仕様](docs/format.md)
+
+数値の入った `.npy` と `.csv` を学習済みモデルで圧縮できます。最後の軸を特徴量として扱い、任意の先行軸と行順を維持します。圧縮ファイル `.gcz` は既定でデコーダを内蔵し、復元には Python と NumPy だけで足ります。
+
+## まず圧縮を試す
+
+Python 3.12 の仮想環境で、リポジトリのルートから実行します。下の例は学習用と圧縮用に別々の128次元の特徴量を作り、元のチャートオートエンコーダ（CAE）を学習します。
+
+~~~sh
+python -m pip install ".[cae]"
+python examples/make_features.py --out demo_run
+python -m goodcover train demo_run/train.npy --method cae -o demo_run/model.gcm
+python -m goodcover compress demo_run/features.npy -m demo_run/model.gcm -o demo_run/features.gcz --max-error 0.01
+python -m goodcover decompress demo_run/features.gcz -o demo_run/restored.npy
+python -m goodcover compare demo_run/features.npy demo_run/restored.npy
+~~~
+
+画面で使うには `python -m goodcover gui` を実行します。既存の `atlas_cloud/results/torus6000/cloud.pt` なども、そのモデルと同じ座標系の入力に使えます。軽量な局所 PCA を使う場合は `pip install ".[train]"` で導入し、学習時の `--method cae` を省きます。
+
+**非可逆圧縮です。** `--max-error` は元の単位での各数値の絶対誤差の上限です。省略すると上限は設けません。保存前に実際のバイト列から復元して全数値を比較します。相関の強い人工特徴量で得た圧縮率は、任意の配列には当てはまりません。可逆 NPZ の実測容量と用途上の精度を確認してから採用してください。
+
+## どの程度小さくなるか
+
+チャート AE で手書き数字の分類器の128次元特徴量を圧縮したところ、5試行の平均で容量は元の約3.77分の1、復元前後の分類結果は99.70%一致しました。各数値の最大絶対誤差を0.01に制限すると、平均2.48倍の圧縮で判定の一致率は99.93%でした。デコーダ込みの測定です。
+
+[比較実験](benchmarks/README.md)には、単一 PCA や通常の8ビット量子化が有利だった例も載せています。手元のデータでの設定選びには [ビット数と誤差上限の比較](docs/codec.md#設定を比較する) を使えます。
+
+## 研究の背景
+
 点群を重なりのある局所領域（チャート）で覆い、各領域で座標を圧縮・再構成する研究です。領域をまとめるときに穴などの位相的な情報を保ちつつ、再構成誤差をどこまで抑えられるかを調べます。
 
-**手元の点群で試すには、[点群版の使い方](atlas_cloud/README.md) から始めてください。** 座標だけを入力し、近傍グラフ上の距離から中心と半径を選びます。メッシュ、所属ラベル、正解のベッチ数は不要です。
+**点群の被覆や位相を調べるには、[点群版の使い方](atlas_cloud/README.md) から始めてください。** 座標だけを入力し、近傍グラフ上の距離から中心と半径を選びます。メッシュ、所属ラベル、正解のベッチ数は不要です。
 
 ![トーラスの学習点4,200点に対する初期チャートの重なりと所属枚数](atlas_cloud/results/coverage.png)
 
@@ -17,8 +46,9 @@
 | 01 [交差の連結成分と多重神経](atlas/research.md) | チャート統合で穴を失わないために、どの交差を記録するか | [NumPy版](atlas/README.md) | [統合実験](atlas/results/summary.csv) |
 | 02 [誤差制約付きの分割・統合](atlas_torch/REPORT.md) | 既知メッシュ上でチャートオートエンコーダ（CAE）の誤差と枚数をどう両立するか | [PyTorch版](atlas_torch/README.md) | [条件別集計](atlas_torch/results/summary.csv) |
 | 03 [未知の点群からの初期被覆](atlas_cloud/REPORT.md) | どの程度の標本数で、座標から構成した神経のベッチ数が正解と一致するか | [点群版](atlas_cloud/README.md) | [全70試行](atlas_cloud/results/benchmark.csv) |
+| 04 [学習済みチャートでの圧縮・復元](benchmarks/README.md) | デコーダを含めた容量と数値誤差、近傍検索の結果をどこまで両立できるか | [特徴量版](docs/codec.md) | [全150件](benchmarks/measurements.csv) |
 
-各ディレクトリは独立して実行できます。同名のモジュールは、それぞれその段階の実験に使った版です。入力例はすべて人工データで、測定値と保存モデルは各ディレクトリの `results/` にあります。
+段階01〜03は独立して実行できます。同名のモジュールは、それぞれその段階の実験に使った版です。これらの入力例は人工データで、測定値と保存モデルは各ディレクトリの `results/` にあります。段階04は段階03の被覆と統合規則を使い、人工データと手書き数字で評価しました。
 
 ## 点群版を試す
 
