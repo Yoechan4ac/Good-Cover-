@@ -8,10 +8,16 @@ from dataclasses import asdict
 import time
 import numpy as np
 import torch
-from surfaces import TARGET, mesh
-from control import Learner, Controller, Limits, measure
-from nerve import ordinary, betti, count_cells
-from cae import ChartAE
+if __package__:
+    from .surfaces import TARGET, mesh
+    from .control import Learner, Controller, Limits, measure
+    from .nerve import ordinary, betti, count_cells
+    from .cae import ChartAE
+else:
+    from surfaces import TARGET, mesh
+    from control import Learner, Controller, Limits, measure
+    from nerve import ordinary, betti, count_cells
+    from cae import ChartAE
 
 
 @torch.no_grad()

@@ -3,9 +3,14 @@ import tempfile
 from pathlib import Path
 import unittest
 import numpy as np
-from cover import fit_cover, maximal_faces, PointCover, read_points, scan
-from examples import points
-from cloud import split_rows, samples, CloudMesh
+if __package__:
+    from .cover import fit_cover, maximal_faces, PointCover, read_points, scan
+    from .examples import points
+    from .cloud import split_rows, samples, CloudMesh
+else:
+    from cover import fit_cover, maximal_faces, PointCover, read_points, scan
+    from examples import points
+    from cloud import split_rows, samples, CloudMesh
 
 
 class CoverTests(unittest.TestCase):
@@ -90,8 +95,12 @@ class CoverTests(unittest.TestCase):
 
     def test_cloud_training(self):
         import torch
-        from control import Learner, Controller
-        from run import evaluate_model
+        if __package__:
+            from .control import Learner, Controller
+            from .run import evaluate_model
+        else:
+            from control import Learner, Controller
+            from run import evaluate_model
         torch.set_num_threads(1)
         raw = points("circle",400,71)
         a = fit_cover(raw[:300],charts=12)

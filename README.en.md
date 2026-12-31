@@ -1,6 +1,23 @@
-# Good Cover — Learning local charts from point clouds
+# Good Cover — Feature compression and chart learning
 
 [日本語](README.md) · **English**
+
+**[Encode and restore feature arrays](docs/codec.en.md)** · [Measurements](benchmarks/measurements.csv) · [Downstream classification](benchmarks/classification_summary.csv) · [Format](docs/format.md)
+
+Train a chart autoencoder on a CSV matrix or NPY tensor, or reuse a trusted checkpoint from this repository. The last axis contains features. The archive embeds a decoder by default and preserves all axes and row order. Reconstruction needs only Python and NumPy.
+
+~~~sh
+python -m pip install ".[cae]"
+python examples/make_features.py --out demo_run
+python -m goodcover train demo_run/train.npy --method cae -o demo_run/model.gcm
+python -m goodcover compress demo_run/features.npy -m demo_run/model.gcm -o demo_run/features.gcz --max-error 0.01
+python -m goodcover decompress demo_run/features.gcz -o demo_run/restored.npy
+python -m goodcover compare demo_run/features.npy demo_run/restored.npy
+~~~
+
+This is lossy compression. The CLI verifies the decoded array before saving. Omitting `--max-error` leaves errors unbounded. Check the reported error, downstream task quality and the measured size of lossless NPZ before relying on a model.
+
+## Research background
 
 How far can we reduce the number of local coordinate systems needed to represent a space while preserving its topology and keeping reconstruction error within a given budget? This project studies the question in three stages, from a merge criterion for known covers to a PyTorch chart autoencoder (CAE) trained on point coordinates alone.
 
@@ -17,8 +34,9 @@ The left panel shows the two charts with the largest overlap in a training set d
 | 01 · [Intersection components and the multinerve](atlas/research.en.md) | Which intersections must we track to avoid losing holes during a merge? | [NumPy](atlas/README.en.md) | [Merge results](atlas/results/summary.csv) |
 | 02 · [Splitting and merging under error constraints](atlas_torch/REPORT.en.md) | How many charts can a CAE on a known mesh save within a reconstruction budget? | [PyTorch](atlas_torch/README.en.md) | [Results by setting](atlas_torch/results/summary.csv) |
 | 03 · [Estimating a cover from coordinates](atlas_cloud/REPORT.en.md) | How often does the estimated nerve recover the expected Betti numbers at different sample sizes? | [Point clouds](atlas_cloud/README.en.md) | [All 70 trials](atlas_cloud/results/benchmark.csv) |
+| 04 · [Feature compression](docs/codec.en.md) | How do size, reconstruction error and nearest-neighbor overlap vary across data types? | [Codec](goodcover/) | [150 measurements](benchmarks/measurements.csv) |
 
-Each directory runs independently and contains the module versions used in that stage. All sample data are synthetic. The `results/` directories contain the measurements and, where applicable, trained models.
+The first three stages run independently using synthetic inputs. Their `results/` directories contain measurements and trained models. Stage 04 builds on the point-cloud code and evaluates synthetic features and handwritten digits.
 
 ## Try the point cloud pipeline
 

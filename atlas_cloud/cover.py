@@ -6,7 +6,10 @@ import numpy as np
 from scipy.spatial import cKDTree
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import connected_components, dijkstra
-from nerve import ordinary, betti, subsets
+if __package__:
+    from .nerve import ordinary, betti, subsets
+else:
+    from nerve import ordinary, betti, subsets
 
 SCALES = tuple(round(1.05 + .05*i, 2) for i in range(14))
 MAX_ORDER = 7

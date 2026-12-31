@@ -2,8 +2,12 @@
 from pathlib import Path
 import argparse
 import csv
-from cover import fit_cover
-from examples import points
+if __package__:
+    from .cover import fit_cover
+    from .examples import points
+else:
+    from cover import fit_cover
+    from examples import points
 
 EXPECTED = dict(circle=(1,1,0), sphere=(1,0,1), torus=(1,2,1), flat=(1,2,1), disk=(1,0,0))
 

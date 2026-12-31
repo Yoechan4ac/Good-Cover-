@@ -4,8 +4,12 @@ import csv
 from pathlib import Path
 import numpy as np
 import torch
-from cae import ChartAE
-from surfaces import mesh
+if __package__:
+    from .cae import ChartAE
+    from .surfaces import mesh
+else:
+    from cae import ChartAE
+    from surfaces import mesh
 
 
 @torch.no_grad()
